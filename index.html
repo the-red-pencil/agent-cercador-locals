@@ -1,0 +1,1880 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/the-red-pencil/agent/main/agent-logo.svg">
+<link rel="icon" type="image/svg+xml" href="https://raw.githubusercontent.com/the-red-pencil/agent/main/agent-logo.svg">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Agent Locals">
+<title>Agent Locals Sabadell — Electrònica</title>
+<style> @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@400;600;700;800&family=Inter:wght@700;800;900&display=swap');*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}:root{--bg:#f5f4f0;--bg2:#ffffff;--bg3:#eeece8;--surface:#e5e3de;--border:#d8d5cf;--border2:#c8c4bc;--accent:#871910;--accent2:#a32018;--text:#0d0d0d;--text2:#2a2826;--text3:#6b6762;--red:#c94040;--green:#2e8a58;--blue:#2a7aaa;--tag-bg:#e8e6e0}body.dark{--bg:#0f0f0f;--bg2:#161616;--bg3:#1e1e1e;--surface:#252525;--border:#2e2e2e;--border2:#3a3a3a;--accent:#e8c547;--accent2:#f0d97a;--text:#f0ede8;--text2:#a8a49e;--text3:#6b6762;--red:#c94040;--green:#4caf7d;--blue:#4a9cc7;--tag-bg:#2a2a2a}body{font-family:'DM Mono',monospace;background:var(--bg);color:var(--text);min-height:100vh;font-size:15px;line-height:1.6}.header{border-bottom:1px solid var(--border);padding:20px 28px;display:flex;align-items:center;justify-content:space-between;background:var(--bg);position:sticky;top:0;z-index:100}.header-brand{display:flex;align-items:center;gap:12px}.header-icon{width:36px;height:36px;background:var(--accent);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:18px;color:#ffffff}body.dark .header-icon{color:#0f0f0f}.header-title{font-family:'Inter',sans-serif;font-weight:900;font-size:15px;letter-spacing:0.18em;color:var(--text);text-transform:uppercase}.header-sub{font-size:12px;color:var(--text3);margin-top:2px}.status-pill{font-size:11px;padding:4px 10px;border-radius:20px;border:1px solid var(--border2);color:var(--text2);display:flex;align-items:center;gap:6px}.status-dot{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}.app{display:grid;grid-template-columns:280px 1fr;height:calc(100vh - 64px)}.sidebar{border-right:1px solid var(--border);overflow-y:auto;background:var(--bg2)}.sidebar-section{padding:16px 20px;border-bottom:1px solid var(--border)}.sidebar-label{font-size:12px;letter-spacing:0.12em;color:var(--text3);text-transform:uppercase;margin-bottom:12px;font-weight:600}.field{margin-bottom:12px}.field label{display:block;font-size:13px;color:var(--text2);margin-bottom:5px}.field input,.field select{width:100%;background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:'DM Mono',monospace;font-size:14px;padding:7px 10px;border-radius:4px;outline:none;transition:border-color 0.15s}.field input:focus,.field select:focus{border-color:var(--accent)}.field select option{background:var(--bg3)}.range-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.check-group{display:flex;flex-direction:column;gap:8px}.check-item{display:flex;align-items:center;gap:8px;cursor:pointer;font-size:14px;color:var(--text2)}.check-item input[type="checkbox"]{width:15px;height:15px;accent-color:var(--accent);cursor:pointer}.check-item span{color:var(--text2)}.zone-block{margin-bottom:10px}.zone-label-row{display:flex;justify-content:space-between;font-size:13px;color:var(--text2);margin-bottom:5px}.zone-val{color:var(--accent);font-weight:500}.zone-bar{width:100%;height:3px;background:var(--border2);border-radius:2px;position:relative;cursor:pointer;margin-bottom:4px}.zone-fill{height:100%;border-radius:2px;background:var(--accent);transition:width 0.2s}input[type="range"].zone-slider{width:100%;margin:0;padding:0;height:3px;border:none;accent-color:var(--accent);background:transparent}.mode-toggle{display:flex;gap:0;border:1px solid var(--border2);border-radius:4px;overflow:hidden;margin-bottom:12px}.mode-btn{flex:1;padding:5px 0;background:transparent;border:none;color:var(--text3);font-family:'DM Mono',monospace;font-size:11px;letter-spacing:0.06em;cursor:pointer;transition:all 0.15s;text-transform:uppercase}.mode-btn.active{background:var(--accent);color:#ffffff;font-weight:600}.mode-btn:not(.active):hover{color:var(--text2)}.dual-range-wrap{position:relative;height:28px;margin:6px 0 4px}.dual-range-track{position:absolute;top:50%;transform:translateY(-50%);width:100%;height:3px;background:var(--border2);border-radius:2px;pointer-events:none}.dual-range-fill{position:absolute;height:100%;background:var(--accent);border-radius:2px;pointer-events:none}.dual-range-wrap input[type="range"]{position:absolute;width:100%;top:50%;transform:translateY(-50%);-webkit-appearance:none;appearance:none;background:transparent;border:none;outline:none;height:3px;pointer-events:none;margin:0;padding:0}.dual-range-wrap input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:var(--accent);border:2px solid var(--bg2);cursor:pointer;pointer-events:all;box-shadow:0 0 0 1px var(--border2)}.dual-range-wrap input[type="range"]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--accent);border:2px solid var(--bg2);cursor:pointer;pointer-events:all}.dual-range-vals{display:flex;justify-content:space-between;font-size:12px;color:var(--text2);margin-top:6px}.dual-range-vals span{color:var(--accent);font-weight:500}.import-wrap{display:flex;align-items:center;gap:8px}.import-wrap input{flex:1;background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:'DM Mono',monospace;font-size:13px;padding:7px 10px;border-radius:4px;outline:none;transition:border-color 0.15s}.import-wrap input:focus{border-color:var(--accent)}.import-wrap .unit{font-size:12px;color:var(--text3);white-space:nowrap}.btn-search{width:100%;padding:10px;background:var(--accent);border:none;border-radius:4px;font-family:'DM Mono',monospace;font-weight:500;font-size:12px;color:#ffffff;cursor:pointer;letter-spacing:0.1em;text-transform:uppercase;transition:background 0.15s,transform 0.1s}.btn-search:hover{background:var(--accent2)}.btn-search:active{transform:scale(0.98)}.btn-reset{width:100%;margin-top:6px;padding:7px;background:transparent;border:1px solid var(--border2);border-radius:4px;color:var(--text3);font-family:'DM Mono',monospace;font-size:12px;cursor:pointer;transition:border-color 0.15s,color 0.15s}.btn-reset:hover{border-color:var(--text3);color:var(--text2)}.main{overflow-y:hidden;display:flex;flex-direction:column}.toolbar{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;border-bottom:1px solid var(--border);background:var(--bg);flex-shrink:0}.result-count{font-size:13px;color:var(--text2)}.result-count strong{color:var(--accent)}.sort-row{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text3)}.sort-row select{background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:'DM Mono',monospace;font-size:12px;padding:4px 8px;border-radius:4px;outline:none;cursor:pointer}.view-btns{display:flex;gap:4px}.view-btn{width:28px;height:28px;background:transparent;border:1px solid var(--border);color:var(--text3);border-radius:4px;cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center;transition:all 0.15s}.view-btn.active{border-color:var(--accent);color:var(--accent);background:rgba(232,197,71,0.08)}.results{padding:20px 24px;flex:1;overflow-y:auto;min-height:0}.results-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}.card{background:var(--bg2);border:1px solid var(--border);border-radius:8px;overflow:hidden;transition:border-color 0.2s,transform 0.2s;cursor:pointer;position:relative}.card:hover{border-color:var(--accent);transform:translateY(-1px)}.card.featured{border-color:var(--accent)}.card-badge{position:absolute;top:10px;left:10px;font-size:10px;font-weight:700;letter-spacing:0.1em;padding:3px 9px;border-radius:3px;text-transform:uppercase;z-index:2;color:#ffffff}.badge-lloguer{background:#0B576F;border:none;color:#ffffff !important}.badge-compra{background:#BE6800;border:none;color:#ffffff !important}.badge-ambdos{background:#5a7a8c;border:none;color:#ffffff !important}.card-score{display:none}.score-note{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--text3);font-family:'DM Mono',monospace}.score-val{font-family:'Inter',sans-serif;font-weight:700;font-size:13px}.score-val.score-high{color:#2e8a58}.score-val.score-mid{color:#c49a1a}.score-val.score-low{color:#7a7570}body.dark .score-val.score-high{color:#4caf7d}body.dark .score-val.score-mid{color:#e8c547}body.dark .score-val.score-low{color:#a8a49e}.card-img{width:100%;height:130px;object-fit:cover;display:block;background:var(--surface)}.card-img-placeholder{width:100%;height:130px;background:var(--surface);display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--text3);letter-spacing:0.06em;text-transform:uppercase}.card-type-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;color:var(--text3);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:4px;margin-top:34px}.card-body{padding:14px 16px}.card-address{font-family:'Syne',sans-serif;font-weight:600;font-size:15px;color:var(--text);margin-bottom:4px}.card-district{font-size:13px;color:var(--text3);margin-bottom:10px}.card-price{font-family:'Syne',sans-serif;font-weight:700;font-size:20px;color:var(--accent);margin-bottom:10px}.card-price span{font-size:13px;font-weight:400;color:var(--text3)}.zones-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.zone-tag{font-size:12px;padding:3px 9px;border-radius:3px;display:flex;align-items:center;gap:4px}.zt-ofi{background:rgba(42,122,170,0.12);color:var(--blue);border:1px solid rgba(42,122,170,0.25)}.zt-lab{background:rgba(135,25,16,0.1);color:var(--accent);border:1px solid rgba(135,25,16,0.2)}.zt-mag{background:rgba(100,80,180,0.1);color:#7060b8;border:1px solid rgba(100,80,180,0.2)}body.dark .zt-ofi{background:rgba(74,156,199,0.15);color:var(--blue);border:1px solid rgba(74,156,199,0.25)}body.dark .zt-lab{background:rgba(232,197,71,0.12);color:var(--accent);border:1px solid rgba(232,197,71,0.2)}body.dark .zt-mag{background:rgba(160,140,220,0.15);color:#b09ee0;border:1px solid rgba(160,140,220,0.25)}body.dark .badge-lloguer{background:#1a7a9a}body.dark .badge-compra{background:#c87800}body.dark .badge-ambdos{background:#4a6a7a}body.dark .card-footer{background:var(--bg3)}body.dark .mode-btn.active{background:var(--accent);color:#0f0f0f;font-weight:600}body.dark .btn-search{background:var(--accent);color:#0f0f0f}body.dark .btn-search:hover{background:var(--accent2);color:#0f0f0f}body.dark .btn-portal:not(.alt){background:var(--accent);color:#0f0f0f}body.dark .btn-portal:not(.alt):hover{background:var(--accent2)}body.dark .btn-compare{background:var(--accent);color:#0f0f0f}body.dark body.dark .view-btn.active{background:rgba(232,197,71,0.12);color:var(--accent);border-color:var(--accent)}.card-specs{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:13px;color:var(--text2);border-top:1px solid var(--border);padding-top:10px}.spec-item{display:flex;align-items:center;gap:5px}.spec-icon{font-size:13px}.card-footer{padding:10px 16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;background:var(--bg3)}.card-source{font-size:12px;color:var(--text3)}.btn-detail{font-size:12px;padding:5px 12px;background:var(--surface);border:1px solid var(--border2);color:var(--text2);border-radius:4px;cursor:pointer;font-family:'DM Mono',monospace;transition:all 0.15s}.btn-detail:hover{border-color:var(--accent);color:var(--accent)}.empty-state{display:flex;flex-direction:column;align-items:center;justify-content:center;height:300px;color:var(--text3);gap:12px;font-size:13px}.empty-icon{font-size:40px;opacity:0.3}.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:200;display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;pointer-events:none;transition:opacity 0.2s}.modal-overlay.open{opacity:1;pointer-events:all}.modal{background:var(--bg2);border:1px solid var(--border2);border-radius:12px;width:100%;max-width:560px;max-height:85vh;overflow-y:auto;transform:translateY(8px);transition:transform 0.2s}.modal-overlay.open .modal{transform:translateY(0)}.modal-header{padding:20px 24px 0;display:flex;justify-content:space-between;align-items:flex-start}.modal-title{font-family:'Syne',sans-serif;font-weight:700;font-size:16px;color:var(--text)}.modal-district{font-size:13px;color:var(--text3);margin-top:2px}.modal-close{width:28px;height:28px;background:var(--surface);border:1px solid var(--border);border-radius:4px;color:var(--text2);cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0}.modal-body{padding:16px 24px 24px}.modal-price{font-family:'Syne',sans-serif;font-weight:800;font-size:28px;color:var(--accent);margin:12px 0}.modal-section-title{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--text3);margin-bottom:8px;margin-top:16px}.modal-zones{display:flex;gap:8px;flex-wrap:wrap}.modal-zone-card{flex:1;min-width:130px;background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:10px 12px;text-align:center}.mzc-icon{font-size:20px;margin-bottom:4px}.mzc-name{font-size:11px;color:var(--text2);margin-bottom:3px}.mzc-val{font-size:13px;color:var(--accent);font-weight:500}.modal-specs-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}.modal-spec{background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:8px 12px;font-size:12px}.msp-label{color:var(--text3);font-size:10px;margin-bottom:2px}.msp-val{color:var(--text);font-weight:500}.modal-notes{background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:12px;font-size:12px;color:var(--text2);line-height:1.7;margin-top:4px}.modal-links{display:flex;gap:8px;margin-top:16px}.btn-portal{flex:1;padding:9px;background:var(--accent);border:none;border-radius:4px;font-family:'Syne',sans-serif;font-weight:700;font-size:12px;color:#ffffff;cursor:pointer;text-decoration:none;display:block;text-align:center;transition:background 0.15s}.btn-portal:hover{background:var(--accent2)}.btn-portal.alt{background:transparent;border:1px solid var(--border2);color:var(--text2);font-family:'DM Mono',monospace;font-size:11px}.btn-portal.alt:hover{border-color:var(--text2);color:var(--text)}.loading-bar{height:2px;background:var(--border);width:100%;overflow:hidden}.loading-fill{height:100%;background:var(--accent);width:0%;transition:width 0.5s ease}.loading-state{padding:40px 24px;display:flex;flex-direction:column;align-items:center;gap:16px}.loading-label{font-size:12px;color:var(--text2)}.loading-step{font-size:11px;color:var(--text3)}.ai-log{background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:10px 14px;font-size:11px;color:var(--text3);margin:0 24px 16px;font-family:'DM Mono',monospace;line-height:1.8}.log-line{display:flex;gap:8px}.log-ok{color:var(--green)}.log-info{color:var(--accent)}::-webkit-scrollbar{width:4px}::-webkit-scrollbar-track{background:var(--bg2)}::-webkit-scrollbar-thumb{background:var(--border2);border-radius:2px}.tags-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.tag{font-size:10px;padding:2px 8px;border-radius:3px;background:var(--tag-bg);border:1px solid var(--border);color:var(--text3)}.compare-bar{position:fixed;bottom:0;left:0;right:0;background:var(--bg2);border-top:1px solid var(--accent);padding:10px 24px;display:flex;align-items:center;gap:12px;z-index:100;transform:translateY(100%);transition:transform 0.3s}.compare-bar.visible{transform:translateY(0)}.compare-bar-label{font-size:12px;color:var(--text2);flex:1}.btn-compare{padding:7px 16px;background:var(--accent);border:none;border-radius:4px;cursor:pointer;font-family:'Syne',sans-serif;font-weight:700;font-size:12px;color:#ffffff}.btn-compare-clear{padding:7px 12px;background:transparent;border:1px solid var(--border2);border-radius:4px;cursor:pointer;font-size:11px;color:var(--text3);font-family:'DM Mono',monospace}.no-results-msg{padding:60px 24px;text-align:center;color:var(--text3);font-size:13px;line-height:2}#mapCanvas{width:100%;height:100%;display:block;cursor:grab}#mapCanvas:active{cursor:grabbing}.theme-toggle{width:28px;height:28px;border-radius:4px;background:transparent;border:1px solid var(--border2);color:var(--text2);cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center;transition:all 0.15s}.theme-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.btn-mobile-filtres{display:none;align-items:center;gap:6px;padding:7px 14px;background:var(--accent);border:none;border-radius:4px;color:#fff;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;cursor:pointer;white-space:nowrap;flex-shrink:0}
+.drawer-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:149}
+.drawer-backdrop.open{display:block}
+.drawer-handle{display:none;width:36px;height:4px;background:var(--border2);border-radius:2px;margin:10px auto 6px}
+.mobile-welcome{display:none;flex-direction:column;align-items:center;gap:14px;padding:32px 20px;text-align:center}
+.mobile-welcome-hint{background:var(--accent);color:#fff;border-radius:8px;padding:10px 20px;font-family:'DM Mono',monospace;font-weight:500;font-size:14px;max-width:280px;line-height:1.6}
+.mobile-welcome-sub{font-size:14px;color:var(--text3);max-width:280px;line-height:1.8}
+.mobile-welcome-btn{width:100%;max-width:280px;padding:12px;background:var(--accent);border:none;border-radius:4px;font-family:'DM Mono',monospace;font-weight:500;font-size:13px;color:#fff;cursor:pointer;letter-spacing:0.1em;text-transform:uppercase}
+.mobile-welcome-btn.alt{background:var(--surface);border:1px solid var(--border2);color:var(--text2)}
+.admin-bar{display:none;background:#8b1a2e;padding:8px 16px;align-items:center;gap:12px;flex-shrink:0}
+.admin-bar.visible{display:flex}
+.admin-bar-info{font-size:11px;color:rgba(255,255,255,0.7);display:flex;align-items:center;gap:8px}
+.admin-bar-dot{width:7px;height:7px;border-radius:50%;background:#b5c400;flex-shrink:0}
+.admin-mode-badge{background:rgba(181,196,0,0.2);color:#b5c400;border:1px solid rgba(181,196,0,0.4);border-radius:4px;font-size:11px;padding:3px 8px;letter-spacing:0.06em}
+@media(max-width:767px){.app{grid-template-columns:1fr;height:auto}.main{height:calc(100vh - 52px)}.header{padding:10px 14px}.header-sub{display:none}.header-title{font-size:13px}.status-pill{display:none}.toolbar{padding:8px 12px;flex-wrap:wrap;gap:6px}.results{padding:10px 12px}.results-grid{grid-template-columns:1fr;gap:10px}.ai-log{margin:0 12px 10px}.btn-mobile-filtres{display:flex}.drawer-handle{display:block}#welcomeState{display:none!important}.mobile-welcome{display:flex}.sidebar{position:fixed;bottom:0;left:0;right:0;top:auto;width:100%;max-height:88vh;border-right:none;border-radius:16px 16px 0 0;z-index:150;transform:translateY(110%);transition:transform 0.3s cubic-bezier(.32,.72,0,1);box-shadow:0 -4px 24px rgba(0,0,0,0.18)}.sidebar.open{transform:translateY(0)}.modal{border-radius:16px 16px 0 0;max-width:100%;max-height:92vh;position:fixed;bottom:0;left:0;right:0}.modal-overlay{align-items:flex-end;padding:0}}
+@media(min-width:768px){.btn-mobile-filtres{display:none!important}.drawer-backdrop{display:none!important}.mobile-welcome{display:none!important}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-brand" onclick="tornarInici()" style="cursor:pointer" title="Tornar a l'inici">
+    <div class="header-icon" id="headerIcon">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="9" cy="9" r="6.2" stroke="currentColor" stroke-width="1.7"/>
+        <rect x="5.8" y="8" width="6.4" height="5.2" rx="0.2" stroke="currentColor" stroke-width="1.3" fill="none"/>
+        <rect x="7" y="9.1" width="1.2" height="1.2" rx="0.15" stroke="currentColor" stroke-width="0.9" fill="none"/>
+        <rect x="9.8" y="9.1" width="1.2" height="1.2" rx="0.15" stroke="currentColor" stroke-width="0.9" fill="none"/>
+        <rect x="8.2" y="11.2" width="1.6" height="2" rx="0.15" stroke="currentColor" stroke-width="0.9" fill="none"/>
+        <line x1="13.8" y1="13.8" x2="19.2" y2="19.2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <div class="header-title">CERCADOR DE LOCALS</div>
+      <div class="header-sub" id="headerSub">Cerca i comparativa de locals per a empreses i negocis</div>
+    </div>
+  </div>
+  <div style="display:flex;align-items:center;gap:8px">
+    <button class="btn-mobile-filtres" onclick="obrirFiltres()">⚙ Filtres</button>
+    <button onclick="executarCercaAdmin()" id="btnExecAdmin" style="display:none;padding:7px 16px;background:#b5c400;border:none;border-radius:4px;font-family:'DM Mono',monospace;font-weight:500;font-size:12px;color:#2a2000;cursor:pointer;letter-spacing:0.08em;text-transform:uppercase">↻ Executar cerca ara</button>
+    <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Canviar tema">☀️</button>
+    <div class="status-pill">
+      <div class="status-dot"></div>
+      <span id="agentStatus">Actiu</span>
+    </div>
+  </div>
+</header>
+<div class="admin-bar" id="adminBar">
+  <div class="admin-bar-info">
+    <div class="admin-bar-dot"></div>
+    <span class="admin-mode-badge">Estàs en mode admin</span>
+    <span id="adminLastRun"></span>
+  </div>
+</div>
+<div class="drawer-backdrop" id="drawerBackdrop" onclick="tancarFiltres()"></div>
+
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="drawer-handle"></div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Ús del local</div>
+      <div class="field" style="margin-bottom:8px">
+        <textarea id="usLocal" rows="2" placeholder="Ex: empresa de solucions electròniques, laboratori de R+D, taller de prototips..." style="width:100%;background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:'DM Mono',monospace;font-size:11px;padding:7px 10px;border-radius:4px;outline:none;resize:none;line-height:1.6;transition:border-color 0.15s" onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'" oninput="updateHeaderSub()"></textarea>
+      </div>
+      <div class="field" style="margin-bottom:0">
+        <label>Nombre de persones</label>
+        <select id="selPersones" onchange="updateHeaderSub()">
+          <option value="">No especificat</option>
+          <option value="1">1 persona</option>
+          <option value="2" selected>2 persones</option>
+          <option value="3">3 persones</option>
+          <option value="4">4 persones</option>
+          <option value="5">5 persones</option>
+          <option value="6-10">6–10 persones</option>
+          <option value="10+">Més de 10</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Modalitat</div>
+      <div class="check-group">
+        <label class="check-item">
+          <input type="checkbox" id="chkLloguer" checked>
+          <span>Lloguer</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="chkCompra" checked>
+          <span>Compra</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Superfície total</div>
+      <div class="mode-toggle">
+        <button class="mode-btn" id="m2ModeExact" onclick="setM2Mode('exact')">Superfície exacta</button>
+        <button class="mode-btn active" id="m2ModeRange" onclick="setM2Mode('range')">Rang</button>
+      </div>
+      <div id="m2Exact" style="display:none">
+        <div class="import-wrap">
+          <input type="number" id="exactM2" value="85" min="50" max="1000" placeholder="Ex: 85">
+          <span class="unit">m²</span>
+        </div>
+        <div style="font-size:10px;color:var(--text3);margin-top:4px">± 20% de marge aplicat</div>
+      </div>
+      <div id="m2Range">
+        <div class="dual-range-wrap" id="m2DualWrap">
+          <div class="dual-range-track"><div class="dual-range-fill" id="m2Fill"></div></div>
+          <input type="range" id="m2RangeMin" min="50" max="1000" value="70" step="10" oninput="updateDual('m2')">
+          <input type="range" id="m2RangeMax" min="50" max="1000" value="100" step="10" oninput="updateDual('m2')">
+        </div>
+        <div class="dual-range-vals">
+          <span id="m2ValMin">70 m²</span>
+          <span id="m2ValMax">100 m²</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Pressupost mensual (lloguer)</div>
+      <div class="mode-toggle">
+        <button class="mode-btn" id="preuModeExact" onclick="setPreuMode('exact')">Import exacte</button>
+        <button class="mode-btn active" id="preuModeRange" onclick="setPreuMode('range')">Rang</button>
+      </div>
+      <div id="preuExact" style="display:none">
+        <div class="import-wrap">
+          <input type="number" id="exactPreu" value="1500" min="200" max="5000" placeholder="Ex: 1500">
+          <span class="unit">€/mes</span>
+        </div>
+        <div style="font-size:10px;color:var(--text3);margin-top:4px">± 15% de marge aplicat</div>
+      </div>
+      <div id="preuRange">
+        <div class="dual-range-wrap" id="preuDualWrap">
+          <div class="dual-range-track"><div class="dual-range-fill" id="preuFill"></div></div>
+          <input type="range" id="preuRangeMin" min="200" max="5000" value="600" step="50" oninput="updateDual('preu')">
+          <input type="range" id="preuRangeMax" min="200" max="5000" value="800" step="50" oninput="updateDual('preu')">
+        </div>
+        <div class="dual-range-vals">
+          <span id="preuValMin">600 €</span>
+          <span id="preuValMax">3.500 €</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Zones requerides</div>
+      <div style="font-size:10px;color:var(--text3);margin-bottom:10px;line-height:1.6">Si tots els valors estan a 0, la cerca es regirà per la superfície total indicada.</div>
+      <div class="zone-block">
+        <div class="zone-label-row">
+          <span>🖥 Oficina</span>
+          <span class="zone-val" id="valOfi">0 m²</span>
+        </div>
+        <input type="range" class="zone-slider" min="0" max="100" value="0" id="slOfi"
+          oninput="updateZoneTotal()">
+      </div>
+      <div class="zone-block">
+        <div class="zone-label-row">
+          <span>🔬 Laboratori</span>
+          <span class="zone-val" id="valLab">0 m²</span>
+        </div>
+        <input type="range" class="zone-slider" min="0" max="200" value="0" id="slLab"
+          oninput="updateZoneTotal()">
+      </div>
+      <div class="zone-block">
+        <div class="zone-label-row">
+          <span>📦 Magatzem</span>
+          <span class="zone-val" id="valMag">0 m²</span>
+        </div>
+        <input type="range" class="zone-slider" min="0" max="200" value="0" id="slMag"
+          oninput="updateZoneTotal()">
+      </div>
+      <div class="zone-block">
+        <div class="zone-label-row">
+          <span>🛎 Recepció</span>
+          <span class="zone-val" id="valRec">0 m²</span>
+        </div>
+        <input type="range" class="zone-slider" min="0" max="50" value="0" id="slRec"
+          oninput="updateZoneTotal()">
+      </div>
+      <div style="margin-top:10px;padding:8px 10px;background:var(--bg3);border:1px solid var(--border);border-radius:4px;display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text3)">Total zones</span>
+        <span style="font-size:13px;font-weight:500;color:var(--accent)" id="valZoneTotal">0 m²</span>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Accés i planta</div>
+      <div class="check-group">
+        <label class="check-item">
+          <input type="checkbox" id="accPeuCarrer" checked>
+          <span>Peu de carrer (preferent)</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="accAscensor" checked>
+          <span>Planta amb ascensor</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="accRampa">
+          <span>Rampa / accés de vehicles</span>
+        </label>
+      </div>
+      <div style="font-size:10px;color:var(--text3);margin-top:8px;line-height:1.6">Peu de carrer puntua +15 en l'avaluació. Plantes sense ascensor queden excloses.</div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Aparcament proper</div>
+      <div class="check-group">
+        <label class="check-item">
+          <input type="checkbox" id="parkInclos" checked>
+          <span>Inclòs al local</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="parkProper" checked>
+          <span>Aparcament públic proper</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="parkCarrer">
+          <span>Zona de càrrega/descàrrega</span>
+        </label>
+      </div>
+      <div class="field" style="margin-top:10px;margin-bottom:0">
+        <label>Distància màxima acceptada</label>
+        <select id="selDistParking">
+          <option value="0">Inclòs (0 m)</option>
+          <option value="100">≤ 100 m</option>
+          <option value="200" selected>≤ 200 m</option>
+          <option value="500">≤ 500 m</option>
+          <option value="999">Sense límit</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Requisits tècnics</div>
+      <div class="check-group">
+        <label class="check-item">
+          <input type="checkbox" id="reqTrifasica" checked>
+          <span>Connexió trifàsica</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="reqFibra" checked>
+          <span>Fibra òptica disponible</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="reqCarrega">
+          <span>Moll de càrrega</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="reqAire">
+          <span>Climatització industrial</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="reqAcces">
+          <span>Accés per a mercaderies</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="reqParking">
+          <span>Aparcament incl.</span>
+        </label>
+      </div>
+
+      <div style="border-top:1px dashed var(--border);margin:14px 0 14px"></div>
+
+      <div class="sidebar-label">Altres especificacions</div>
+      <div style="font-size:10px;color:var(--text3);margin-bottom:10px;line-height:1.6">Requisits addicionals que no estiguin contemplats als filtres anteriors.</div>
+      <div class="check-group" style="margin-bottom:12px">
+        <label class="check-item">
+          <input type="checkbox" id="espVentilacio">
+          <span>Ventilació / extracció d'aire</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="espGenerador">
+          <span>Preinstal·lació generador</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="espSAI">
+          <span>SAI / alimentació ininterrompuda</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="espSolera">
+          <span>Solera reforçada (pes equips)</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="espCamara">
+          <span>Cambra de temperatura controlada</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="espSeguretat">
+          <span>Sistemes de seguretat / alarma</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="espRepresentacio">
+          <span>Zona de representació / visites clients</span>
+        </label>
+        <label class="check-item">
+          <input type="checkbox" id="espExpansio">
+          <span>Possibilitat d'expansió futura</span>
+        </label>
+      </div>
+      <div class="field" style="margin-bottom:0">
+        <label>Especificacions lliures</label>
+        <textarea id="altresEsp" rows="3" placeholder="Qualsevol requisit addicional: proximitat a proveïdors, normativa específica, certificació ISO, soroll, etc." style="width:100%;background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:'DM Mono',monospace;font-size:11px;padding:7px 10px;border-radius:4px;outline:none;resize:none;line-height:1.6;transition:border-color 0.15s" onfocus="this.style.borderColor='var(--accent)'" onblur="this.style.borderColor='var(--border)'"></textarea>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Ubicació</div>
+      <div class="field" style="margin-bottom:8px">
+        <label>Municipi o zona</label>
+        <input type="text" id="inputMunicipi" value="Sabadell" placeholder="Ex: Sabadell, Terrassa, Vallès Occidental..." style="width:100%" oninput="updateHeaderSub();toggleZonesSabadell()">
+      </div>
+      <div class="field" id="zonesSabadellWrap" style="margin-bottom:8px">
+        <label>Zona de Sabadell</label>
+        <select id="selZonaSabadell" style="width:100%">
+          <option value="">Totes les zones</option>
+          <option value="centre">Centre / Eixample</option>
+          <option value="polindustrial">Polígon Industrial</option>
+          <option value="galo">Galo / Can Rull</option>
+          <option value="nord">Zona Nord</option>
+          <option value="sud">Campoamor / Sud</option>
+          <option value="est">Ca n'Oriac / Est</option>
+        </select>
+      </div>
+      <div class="field" style="margin-bottom:0">
+        <label>Zona específica lliure (opcional)</label>
+        <input type="text" id="inputZonaEsp" placeholder="Ex: Can Roqueta, Can Llong, Ripoll..." style="width:100%">
+      </div>
+      <div style="font-size:10px;color:var(--text3);margin-top:8px;line-height:1.6">Pots canviar el municipi en qualsevol moment. El desplegable de zones és exclusiu per a Sabadell.</div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Alçada lliure mínima</div>
+      <div class="field">
+        <select id="selAlcada">
+          <option value="0">Sense requisit</option>
+          <option value="3">≥ 3 m</option>
+          <option value="4" selected>≥ 4 m</option>
+          <option value="5">≥ 5 m</option>
+          <option value="6">≥ 6 m</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Portals de cerca</div>
+      <div style="font-size:12px;color:var(--text3);margin-bottom:10px;font-weight:600">Portals professionals</div>
+      <div class="check-group" style="margin-bottom:12px">
+        <label class="check-item"><input type="checkbox" id="portalIdeali" checked><span>Idealista</span></label>
+        <label class="check-item"><input type="checkbox" id="portalFotocasa" checked><span>Fotocasa</span></label>
+        <label class="check-item"><input type="checkbox" id="portalLocalret" checked><span>nau.cat / Localret</span></label>
+        <label class="check-item"><input type="checkbox" id="portalBpime" checked><span>BPIME</span></label>
+        <label class="check-item"><input type="checkbox" id="portalHabitaclia" checked><span>Habitaclia</span></label>
+        <label class="check-item"><input type="checkbox" id="portalPisoscom" checked><span>Pisos.com</span></label>
+        <label class="check-item"><input type="checkbox" id="portalMasachs"><span>Masachs Industrial</span></label>
+        <label class="check-item"><input type="checkbox" id="portalIncasol"><span>Incasòl (públic)</span></label>
+        <label class="check-item"><input type="checkbox" id="portalEnalquiler"><span>enAlquiler.com</span></label>
+        <label class="check-item"><input type="checkbox" id="portalYalocales"><span>Yalocales</span></label>
+        <label class="check-item"><input type="checkbox" id="portalLocanex"><span>Locanex</span></label>
+      </div>
+      <div style="font-size:12px;color:var(--text3);margin-bottom:10px;font-weight:600">Immobiliàries locals Sabadell</div>
+      <div class="check-group" style="margin-bottom:12px">
+        <label class="check-item"><input type="checkbox" id="portalNolkers" checked><span>Nolkers Consulting</span></label>
+        <label class="check-item"><input type="checkbox" id="portalFlamat" checked><span>Flamat Sabadell</span></label>
+        <label class="check-item"><input type="checkbox" id="portalAgincat" checked><span>Agincat</span></label>
+        <label class="check-item"><input type="checkbox" id="portalApigs" checked><span>API GS</span></label>
+        <label class="check-item"><input type="checkbox" id="portalEspaipropi"><span>Espai Propi</span></label>
+        <label class="check-item"><input type="checkbox" id="portalCameva"><span>Cameva</span></label>
+        <label class="check-item"><input type="checkbox" id="portalNostrallar"><span>Finques Nostra Llar</span></label>
+        <label class="check-item"><input type="checkbox" id="portalCentury21"><span>Century 21 AMG</span></label>
+        <label class="check-item"><input type="checkbox" id="portalJcimmobles"><span>JC Immobles</span></label>
+      </div>
+      <div style="font-size:12px;color:var(--text3);margin-bottom:10px;font-weight:600">Particulars i altres</div>
+      <div class="check-group" style="margin-bottom:16px">
+        <label class="check-item"><input type="checkbox" id="portalWallapop"><span>Wallapop (locals)</span></label>
+        <label class="check-item"><input type="checkbox" id="portalMilanuncios"><span>Milanuncios</span></label>
+        <label class="check-item"><input type="checkbox" id="portalInfonegocio"><span>Infonegocios</span></label>
+        <label class="check-item"><input type="checkbox" id="portalAjuntament"><span>Borsa locals Ajuntament</span></label>
+      </div>
+
+      <div style="font-size:11px;color:var(--text3);margin-bottom:8px">Afegir cercador propi</div>
+      <div id="customPortalsList"></div>
+      <div style="display:flex;gap:6px;margin-bottom:4px">
+        <input type="text" id="newPortalName" placeholder="Nom (ex: API Sabadell)" style="flex:1;background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:'DM Mono',monospace;font-size:12px;padding:6px 8px;border-radius:4px;outline:none;min-width:0">
+        <input type="text" id="newPortalUrl" placeholder="URL" style="flex:2;background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:'DM Mono',monospace;font-size:12px;padding:6px 8px;border-radius:4px;outline:none;min-width:0">
+        <button onclick="addCustomPortal()" style="padding:6px 10px;background:var(--accent);border:none;border-radius:4px;color:#ffffff;font-family:'Syne',sans-serif;font-weight:700;font-size:12px;cursor:pointer;flex-shrink:0">+</button>
+      </div>
+      <div style="font-size:10px;color:var(--text3);line-height:1.6">Pots afegir qualsevol immobiliària local, gestoria o cercador propi.</div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Programació de la cerca</div>
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">
+        <div style="font-size:12px;color:var(--text2);flex:1">Periodicitat automàtica</div>
+        <select id="selPeriode" style="background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:'DM Mono',monospace;font-size:12px;padding:5px 8px;border-radius:4px;outline:none;cursor:pointer" onchange="updateScheduleInfo()">
+          <option value="manual">Manual (sense programació)</option>
+          <option value="daily">Diàriament</option>
+          <option value="weekly" selected>Setmanalment</option>
+          <option value="biweekly">Quinzenalment</option>
+          <option value="monthly">Mensualment</option>
+        </select>
+      </div>
+      <div id="scheduleInfo" style="background:var(--bg3);border:1px solid var(--border);border-radius:4px;padding:10px 12px;font-size:11px;color:var(--text2);line-height:1.8"></div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Puntuació cercador</div>
+      <div style="font-size:11px;color:var(--text2);line-height:1.8">
+        Cada local rep una puntuació de 0 a 100 basada en els criteris marcats. La ponderació és:
+      </div>
+      <div style="margin-top:8px;display:grid;grid-template-columns:1fr auto;gap:3px 10px;font-size:11px;color:var(--text3)">
+        <span>Superfície ≥ 120m²</span><span style="color:var(--accent);font-weight:600">20 pts</span>
+        <span>Peu de carrer</span><span style="color:var(--accent);font-weight:600">15 pts</span>
+        <span>Preu &lt; 1.000€/mes</span><span style="color:var(--accent);font-weight:600">15 pts</span>
+        <span>Climatització industrial</span><span style="color:var(--accent);font-weight:600">12 pts</span>
+        <span>Bany</span><span style="color:var(--accent);font-weight:600">12 pts</span>
+        <span>Cuina / office</span><span style="color:var(--accent);font-weight:600">10 pts</span>
+        <span>Parking / aparcament</span><span style="color:var(--accent);font-weight:600">10 pts</span>
+        <span>Preu &lt; 1.500€/mes</span><span style="color:var(--accent);font-weight:600">10 pts</span>
+        <span>Fibra òptica</span><span style="color:var(--accent);font-weight:600">5 pts</span>
+        <span>Alçada ≥ 4m</span><span style="color:var(--accent);font-weight:600">5 pts</span>
+        <span>Accés vehicles</span><span style="color:var(--accent);font-weight:600">5 pts</span>
+        <span>Moll de càrrega</span><span style="color:var(--accent);font-weight:600">5 pts</span>
+        <span>Alçada ≥ 5m (bonus)</span><span style="color:var(--accent);font-weight:600">3 pts</span>
+        <span>Trifàsica</span><span style="color:var(--accent);font-weight:600">0 pts</span>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <button class="btn-search" style="background:#b5c400;color:#2a2000" onclick="runSearch()">⚡ Executar cerca</button>
+      <button class="btn-reset" onclick="resetForm()">Restablir filtres</button>
+    </div>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main" id="mainArea">
+
+    <!-- Welcome state -->
+    <div id="welcomeState" class="loading-state">
+      <div style="opacity:0.35;margin-bottom:4px">
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="3"/>
+          <line x1="30" y1="30" x2="43" y2="43" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div style="font-family:'Inter',sans-serif;font-weight:900;font-size:17px;color:var(--text2);letter-spacing:0.14em;text-transform:uppercase">Agent de cerca de locals</div>
+      <div style="font-size:12px;color:var(--text3);max-width:300px;text-align:center;line-height:1.8">
+        Configura els filtres i executa la cerca. L'agent analitzarà els portals immobiliaris i mostrarà les ofertes disponibles.
+      </div>
+      <button class="btn-search" style="width:200px;margin-top:8px;background:#b5c400;color:#2a2000" onclick="if(window.innerWidth<=767){obrirFiltres();}">Configura els filtres</button>
+    </div>
+
+    <!-- Welcome mòbil (ocult en desktop) -->
+    <div class="mobile-welcome">
+      <div style="opacity:0.4">
+        <svg width="56" height="56" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="3"/>
+          <line x1="30" y1="30" x2="43" y2="43" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div style="font-family:'Inter',sans-serif;font-weight:900;font-size:18px;color:var(--text2);letter-spacing:0.14em;text-transform:uppercase">Agent de cerca de locals</div>
+      <div class="mobile-welcome-hint">Abans de començar, configura els filtres de la cerca</div>
+      <div class="mobile-welcome-sub">L'agent analitzarà els portals immobiliaris i mostrarà les ofertes disponibles.</div>
+      <button class="mobile-welcome-btn" onclick="obrirFiltres()">⚙ Filtres</button>
+      <button class="mobile-welcome-btn alt" onclick="runSearch()">↻ Última cerca realitzada</button>
+    </div>
+
+    <!-- Loading state -->
+    <div id="loadingState" style="display:none">
+      <div class="loading-bar"><div class="loading-fill" id="loadBar"></div></div>
+      <div class="loading-state">
+        <div style="font-size:32px">🔍</div>
+        <div class="loading-label" id="loadLabel">Iniciant cerca...</div>
+        <div class="loading-step" id="loadStep"></div>
+      </div>
+    </div>
+
+    <!-- Results -->
+    <div id="resultsState" style="display:none;flex-direction:column;flex:1;min-height:0;overflow:hidden">
+      <div class="toolbar">
+        <div class="result-count"><strong id="countNum">0</strong> locals trobats</div>
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="sort-row">
+            Ordenar per
+            <select id="sortBy" onchange="sortResults()">
+              <option value="score">Puntuació cercador</option>
+              <option value="price_asc">Preu ↑</option>
+              <option value="price_desc">Preu ↓</option>
+              <option value="m2_desc">m² ↓</option>
+            </select>
+          </div>
+          <div class="view-btns">
+            <button class="view-btn active" id="btnGrid" onclick="setView('grid')">⊞</button>
+            <button class="view-btn" id="btnList" onclick="setView('list')">☰</button>
+          <div class="view-btns">
+            <button class="view-btn active" id="btnGrid" onclick="setView('grid')">⊞</button>
+            <button class="view-btn" id="btnList" onclick="setView('list')">☰</button>
+            <button class="view-btn" onclick="obrirGoogleMapsTots()" title="Obrir a Google Maps" style="font-size:13px">📍</button>
+            <button class="view-btn" onclick="downloadTots()" title="Exportar / enviar resultats" style="width:auto;padding:0 8px;font-size:11px;letter-spacing:0.04em">⬇ Exportar</button>
+          </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ai-log" id="aiLog"></div>
+
+      <div class="results">
+        <div class="results-grid" id="resultsGrid"></div>
+      </div>
+      <div id="mapContainer"></div>
+    </div>
+
+  </main>
+</div>
+
+<!-- MODAL DETAIL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="modalContent"></div>
+</div>
+
+<!-- COMPARE BAR -->
+<div class="compare-bar" id="compareBar">
+  <div class="compare-bar-label" id="compareLabel">0 locals seleccionats per comparar</div>
+  <span style="font-size:11px;color:var(--text3)">màx. 3</span>
+  <button class="btn-compare-clear" onclick="clearCompare()">Netejar</button>
+  <button class="btn-compare" onclick="openCompare()">Comparar ↗</button>
+</div>
+
+<script>
+const PORTALS = {
+  idealista:    { name: "Idealista",    url: "https://www.idealista.com/venta-locales/sabadell/", color: "#4a9cc7" },
+  fotocasa:     { name: "Fotocasa",     url: "https://www.fotocasa.es/ca/lloguer/locals-comercials/sabadell/totes-les-zones/l/", color: "#e05a2b" },
+  localret:     { name: "nau.cat",      url: "https://www.nau.cat/ca/busca-naus/?localitat=sabadell", color: "#4caf7d" },
+  bpime:        { name: "BPIME",        url: "https://bpime.cat/borsa-immobles/", color: "#b09ee0" },
+  habitaclia:   { name: "Habitaclia",   url: "https://www.habitaclia.com/alquiler-naves_industriales-sabadell.htm", color: "#e05a8a" },
+  pisoscom:     { name: "Pisos.com",    url: "https://www.pisos.com/naves-industriales/sabadell/alquiler/", color: "#2288cc" },
+  masachs:      { name: "Masachs",      url: "https://masachs.com/busqueda/?tipo=nave-industrial&provincia=barcelona&municipio=sabadell", color: "#6aaa60" },
+  incasol:      { name: "Incasòl",      url: "https://incasolsolars.cat/locals/", color: "#c7a847" },
+  enalquiler:   { name: "enAlquiler",   url: "https://www.enalquiler.com/locales-comerciales/sabadell/", color: "#e8a030" },
+  yalocales:    { name: "Yalocales",    url: "https://www.yalocales.com/locales-en-alquiler/sabadell/", color: "#5b9bd5" },
+  locanex:      { name: "Locanex",      url: "https://es.locanex.com/sabadell/locales/", color: "#7ab87a" },
+  wallapop:     { name: "Wallapop",     url: "https://es.wallapop.com/app/search?category_ids=14000&location=sabadell", color: "#13c1ac" },
+  milanuncios:  { name: "Milanuncios",  url: "https://www.milanuncios.com/locales-comerciales-en-sabadell/", color: "#f0612e" },
+  infonegocio:  { name: "Infonegocios", url: "https://www.infonegocios.net/locales-comerciales/sabadell/", color: "#8a6fd1" },
+  ajuntament:   { name: "Borsa Aj.",    url: "https://www.sabadell.cat/ca/economia-i-empresa", color: "#c7a847" },
+  // Immobiliàries locals Sabadell
+  nolkers:      { name: "Nolkers",      url: "https://nolkersconsulting.com", color: "#5b7fa6" },
+  flamat:       { name: "Flamat",       url: "https://flamat.es", color: "#c05a3a" },
+  agincat:      { name: "Agincat",      url: "https://agincat.es", color: "#5a9a6a" },
+  apigs:        { name: "API GS",       url: "https://inmuebles.apigs.es", color: "#7a6ab0" },
+  espaipropi:   { name: "Espai Propi",  url: "https://espaipropi.com", color: "#3a8a9a" },
+  cameva:       { name: "Cameva",       url: "https://cameva.es", color: "#a06a3a" },
+  nostrallar:   { name: "Nostra Llar",  url: "https://finques-nostrallar.com", color: "#6a7a5a" },
+  century21:    { name: "Century 21",   url: "https://amg.century21.es", color: "#0a5a8a" },
+  jcimmobles:   { name: "JC Immobles", url: "https://jcimmobles.net", color: "#8a5a70" }
+};
+
+const ZONES_SABADELL = {
+  centre: "Centre / Eixample",
+  polindustrial: "Polígon Industrial",
+  galo: "Galo / Can Rull",
+  nord: "Nord",
+  sud: "Campoamor / Sud",
+  est: "Ca n'Oriac"
+};
+
+let currentResults = [];
+var mapState = null;
+let selectedForCompare = new Set();
+let currentView = 'grid';
+
+// Puntuació cercador v33 — brief validat client (òptim 70–100m²)
+// Nota: al HTML els camps tècnics estan dins r.requisits.X
+// SINCRONITZAT amb calcularScore de LLM.gs.
+function calcularScore(r) {
+  var s = 0;
+  if (r.m2 >= 70 && r.m2 <= 100) s += 20;                                  // òptim
+  else if ((r.m2 >= 50 && r.m2 < 70) || (r.m2 > 100 && r.m2 <= 130)) s += 12; // acceptable
+  if (r.planta === 'peu_carrer') s += 15;
+  if (r.requisits && r.requisits.aire) s += 12;
+  if (r.requisits && r.requisits.bany) s += 12;
+  if (r.requisits && r.requisits.cuina) s += 10;
+  if (r.requisits && r.requisits.parking) s += 10;
+  if (r.preu < 1000) s += 15;
+  else if (r.preu < 1500) s += 10;
+  if (r.requisits && r.requisits.fibra) s += 5;    // desitjable, no requisit
+  if (r.requisits && r.requisits.acces) s += 5;
+  if (r.requisits && r.requisits.carrega) s += 5;
+  if (r.alcada >= 4) s += 5;
+  if (r.alcada >= 5) s += 3;
+  // trifàsica: NO puntua (el client no la necessita)
+  return Math.min(s, 100);
+}
+
+function generateMockResults(params) {
+  const base = [
+    {
+      id: 1,
+      address: "C/ de Buxeda, 42",
+      district: "Polígon Industrial Nord",
+      zone: "polindustrial",
+      type: "nau",
+      modalitat: "lloguer",
+      preu: 1850,
+      m2: 285,
+      alcada: 5.5,
+      zones: { oficina: 35, lab: 90, magatzem: 160 },
+      zonesDeclarades: true,
+      requisits: { trifasica: true, fibra: true, carrega: true, aire: false, acces: true, parking: true, bany: true, cuina: false },
+      planta: "peu_carrer", parkingProper: { tipus: "inclos", distancia: 0 },
+      tags: ["Nau industrial", "Accés camió", "Trifàsica"],
+      notesIA: "Nau diàfana en polígon consolidat. Accés directe C-58. Alçada central 6m, laterals 4m. Instal·lació elèctrica renovada 2022.",
+      comentaris: "Distribució interior: altell d'oficines 35m², zona laboratori delimitada 90m², magatzem posterior 160m². Instal·lació elèctrica renovada. Possibilitat de compartimentar.",
+      portal: "idealista",
+      ref: "ID-SAB-2847",
+      urlAnunci: "https://www.idealista.com/inmueble/105478293/",
+      foto: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80",
+      score: 60,
+      icon: "🏭",
+      contacte: { nom: "Marc Puigdomènech", telefon: "937 264 810", whatsapp: "34937264810", email: "marc.p@finquesatzar.com", web: "https://finquesatzar.com", agencia: "Finques Atzar" },
+      coords: [41.5565, 2.0982]
+    },
+  ];
+
+  return base.filter(r => {
+    const m2ok = r.m2 >= params.minM2 && r.m2 <= params.maxM2;
+    const preuok = r.modalitat === 'compra' || (r.preu >= params.minPreu && r.preu <= params.maxPreu);
+    const modok = (params.lloguer && r.modalitat === 'lloguer') ||
+                  (params.compra && r.modalitat === 'compra') ||
+                  (r.modalitat === 'ambdos');
+    const zonaok = !params.zonaSabadell || r.zone === params.zonaSabadell;
+    return m2ok && preuok && modok && zonaok;
+  });
+}
+
+function getScoreClass(s) {
+  if (s >= 80) return 'score-high';
+  if (s >= 60) return 'score-mid';
+  return 'score-low';
+}
+
+function getModalBadgeClass(m) {
+  if (m === 'lloguer') return 'badge-lloguer';
+  if (m === 'compra') return 'badge-compra';
+  return 'badge-ambdos';
+}
+
+function getModalBadgeText(m) {
+  if (m === 'lloguer') return 'Lloguer';
+  if (m === 'compra') return 'Compra';
+  return 'Lloguer / Compra';
+}
+
+function renderResults(results) {
+  const grid = document.getElementById('resultsGrid');
+  document.getElementById('countNum').textContent = results.length;
+
+  if (results.length === 0) {
+    grid.innerHTML = '<div class="no-results-msg">No s\'han trobat locals amb els filtres actuals.<br>Prova d\'ampliar el rang de superfície o preu.</div>';
+    return;
+  }
+
+  grid.innerHTML = results.map(r => {
+    const plantaColor = r.planta === 'peu_carrer' ? 'var(--green)' : r.planta === 'ascensor' ? 'var(--blue)' : 'var(--red)';
+    const typeLabel = r.type === 'nau' ? '▪ Nau industrial' : r.type === 'mixt' ? '▪ Local mixt' : r.type === 'oficina' ? '▪ Oficina' : '▪ Local comercial';
+    const alcadaPts = r.alcada >= 5 ? '8' : r.alcada >= 4 ? '5' : '0';
+    const carrerPts = r.planta === 'peu_carrer' ? '+15' : '0';
+    const scoreTitle = 'Puntuació cercador: ' + r.score + '/100'
+      + '\nSuperfície en rang (15) · Peu de carrer (' + carrerPts + ' pts)'
+      + '\nClimatització (12) · Bany (12) · Cuina/office (10) · Parking (10)'
+      + '\nPreu <1.000€ (15) / <1.500€ (10) · Fibra (8)'
+      + '\nAccés (5) · Moll càrrega (5) · Alçada ' + r.alcada + 'm (' + alcadaPts + ' pts) · Trifàsica (3)';
+    return `
+    <div class="card ${r.score >= 85 ? 'featured' : ''}" onclick="openModal(${r.id})">
+      <div class="card-badge ${getModalBadgeClass(r.modalitat)}" style="color:#ffffff">${getModalBadgeText(r.modalitat)}</div>
+      ${r.foto
+        ? `<img class="card-img" src="${r.foto}" alt="${r.address}" onerror="this.style.display='none'">`
+        : ''}
+      <div class="card-body">
+        <div class="card-type-badge">${typeLabel}</div>
+        <div class="card-address">${r.address}</div>
+        <div class="card-district">${r.district}</div>
+        <div class="score-note" title="${scoreTitle}">
+          <span class="score-val ${getScoreClass(r.score)}">${r.score}/100</span>
+          <span>puntuació cercador</span>
+        </div>
+        <div class="card-price" style="margin-top:8px">
+          ${r.modalitat === 'compra' ? formatPrice(r.preu) + ' €' : r.preu.toLocaleString('ca') + ' €'}<span>${r.modalitat === 'compra' ? '(venda)' : '/mes'}</span>
+        </div>
+        <div style="margin-bottom:10px">
+          <span style="font-size:15px;font-weight:700;font-family:'Syne',sans-serif;color:var(--text)">${r.m2} m²</span>
+          <span style="font-size:12px;color:var(--text3);margin-left:4px">superfície total</span>
+        </div>
+        <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;font-size:12px">
+          <span style="color:${plantaColor}">${r.planta === 'peu_carrer' ? 'Peu de carrer' : r.planta === 'ascensor' ? 'Planta + ascensor' : 'Sense ascensor'}</span>
+          <span style="color:var(--text3)">·</span>
+          <span style="color:var(--text2)">${r.parkingProper.tipus === 'inclos' ? 'Parking inclòs' : r.parkingProper.tipus === 'public' ? `Parking públic ${r.parkingProper.distancia}m` : `Càrrega/descàrrega ${r.parkingProper.distancia}m`}</span>
+        </div>
+        <div class="card-specs">
+          <div class="spec-item">Alçada ${r.alcada}m</div>
+          <div class="spec-item" style="color:${r.requisits.trifasica ? 'var(--green)' : 'var(--red)'}">Trifàsica ${r.requisits.trifasica ? '✓' : '✗'}</div>
+          <div class="spec-item" style="color:${r.requisits.fibra ? 'var(--green)' : 'var(--red)'}">Fibra ${r.requisits.fibra ? '✓' : '✗'}</div>
+          ${r.requisits.carrega ? `<div class="spec-item" style="color:var(--green)">Moll càrrega ✓</div>` : ''}
+        </div>
+        ${r.comentaris ? `<div style="margin-top:10px;padding:8px 10px;background:var(--bg3);border-left:3px solid var(--border2);border-radius:0 4px 4px 0;font-size:11px;color:var(--text2);line-height:1.7">
+          <div style="font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text3);margin-bottom:3px;font-weight:600">Comentaris</div>
+          ${r.comentaris}
+        </div>` : ''}
+        ${r.contacte ? `<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--border);font-size:11px;color:var(--text3);line-height:1.8">
+          <div style="margin-bottom:4px"><span style="color:var(--text3)">Agent: </span><span style="color:var(--text2);font-weight:500">${r.contacte.nom}</span><span style="color:var(--text3)"> · ${r.contacte.agencia}</span></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button onclick="event.stopPropagation();copiarText('${r.contacte.telefon}','Telèfon')" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:11px;padding:0;font-family:'DM Mono',monospace">📞 ${r.contacte.telefon}</button>
+            <button onclick="event.stopPropagation();copiarText('${r.contacte.email}','Email')" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:11px;padding:0;font-family:'DM Mono',monospace">✉ ${r.contacte.email}</button>
+            ${r.contacte.web ? `<button onclick="event.stopPropagation();obrirEnllas('${r.contacte.web}')" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:11px;padding:0;font-family:'DM Mono',monospace">🌐 Web</button>` : ''}
+          </div>
+        </div>` : ''}
+      </div>
+      <div class="card-footer">
+        <div style="font-size:11px;color:var(--text3)">Via <a href="${r.urlAnunci || PORTALS[r.portal]?.url}" target="_blank" onclick="event.stopPropagation()" style="color:${PORTALS[r.portal]?.color};font-weight:600;text-decoration:none">${PORTALS[r.portal]?.name} ↗</a> · <span style="color:var(--text3)">${r.ref}</span></div>
+        <div style="display:flex;gap:6px">
+          ${r.coords ? `<button class="btn-detail" onclick="event.stopPropagation();obrirGoogleMaps(${r.id})" title="Obrir a Google Maps" style="font-size:11px">📍 GMaps</button>` : ''}
+          <button class="btn-detail" onclick="event.stopPropagation();downloadFitxa(${r.id})" title="Descarregar fitxa" style="font-size:11px">⬇ Fitxa</button>
+          <button class="btn-detail" onclick="event.stopPropagation();toggleCompare(${r.id})" id="cmpBtn${r.id}" title="Pots comparar fins a 3 locals simultàniament">
+            + Comparar
+          </button>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function downloadFitxa(id) {
+  const r = currentResults.find(x => x.id === id);
+  if (!r) return;
+
+  const existing = document.getElementById('downloadMenu');
+  if (existing) existing.remove();
+
+  const menu = document.createElement('div');
+  menu.id = 'downloadMenu';
+  menu.style.cssText = `position:fixed;z-index:9999;background:var(--bg2);border:1px solid var(--border2);border-radius:6px;box-shadow:0 4px 20px rgba(0,0,0,0.25);padding:6px;min-width:160px;font-family:'DM Mono',monospace;font-size:12px`;
+
+  const options = [
+    { label: '📄 PDF (impressió)', fn: () => downloadPDF(id) },
+    { label: '📊 Excel (.xlsx)', fn: () => downloadExcel(id) },
+    { label: '📋 CSV', fn: () => downloadCSV(id) },
+    { label: '✉️ Enviar per correu', fn: () => enviarPerCorreu(id) },
+    { label: '✈️ Enviar per Telegram', fn: () => enviarPerTelegram(id) },
+  ];
+
+  options.forEach(opt => {
+    const btn = document.createElement('button');
+    btn.textContent = opt.label;
+    btn.style.cssText = `display:block;width:100%;padding:8px 12px;background:none;border:none;color:var(--text2);cursor:pointer;text-align:left;border-radius:4px;transition:background 0.1s`;
+    btn.onmouseover = () => btn.style.background = 'var(--bg3)';
+    btn.onmouseout  = () => btn.style.background = 'none';
+    btn.onclick = () => { menu.remove(); opt.fn(); };
+    menu.appendChild(btn);
+  });
+
+  const cardEl = document.querySelector(`#cmpBtn${id}`)?.closest('.card');
+  const rect = cardEl?.getBoundingClientRect() || { right: window.innerWidth - 10, bottom: 200 };
+  menu.style.right  = (window.innerWidth - rect.right + 4) + 'px';
+  menu.style.top    = (rect.bottom + 4) + 'px';
+  document.body.appendChild(menu);
+
+  const close = (e) => { if (!menu.contains(e.target)) { menu.remove(); document.removeEventListener('click', close); } };
+  setTimeout(() => document.addEventListener('click', close), 100);
+}
+
+function downloadPDF(id) {
+  var r = currentResults.find(function(x){return x.id===id;});
+  if (!r) return;
+  var preu = r.modalitat==='compra' ? formatPrice(r.preu*100)+' €' : r.preu.toLocaleString('ca')+' €/mes';
+  var w = window.open('','_blank');
+  if (!w) { mostrarToast('Activa les finestres emergents'); return; }
+  w.document.write('<html><head><title>'+r.address+'</title></head><body style="font-family:monospace;padding:24px;max-width:680px">'
+    +'<h2 style="color:#871910;border-bottom:2px solid #871910;padding-bottom:8px">'+r.address+'</h2>'
+    +'<p>'+r.district+' &nbsp;·&nbsp; Ref. '+r.ref+'</p>'
+    +'<h3 style="color:#871910">'+preu+'</h3>'
+    +'<p>Superfície: <b>'+r.m2+' m²</b> &nbsp;·&nbsp; Alçada: <b>'+r.alcada+' m</b></p>'
+    +'<p>Trifàsica: '+(r.requisits.trifasica?'✓':'✗')+' &nbsp;·&nbsp; Fibra: '+(r.requisits.fibra?'✓':'✗')
+    +' &nbsp;·&nbsp; Peu de carrer: '+(r.planta==='peu_carrer'?'✓':'✗')+'</p>'
+    +'<p>Puntuació cercador: <b>'+r.score+'/100</b></p>'
+    +(r.notesIA?'<p><b>Notes:</b> '+r.notesIA+'</p>':'')
+    +(r.contacte?'<hr><p><b>'+r.contacte.nom+'</b> · '+r.contacte.agencia+'<br>'+r.contacte.telefon+' · '+r.contacte.email+'</p>':'')
+    +'<p><a href="'+(r.urlAnunci||'')+'">Veure anunci ↗</a></p>'
+    +'<script>window.onload=function(){window.print();}<\/scr'+'ipt>'
+    +'</body></html>');
+  w.document.close();
+}
+function downloadCSV(id) {
+  const r = currentResults.find(x => x.id === id);
+  if (!r) return;
+  const esc = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const rows = [
+    ['Camp', 'Valor'],
+    ['Adreça', r.address],
+    ['Districte', r.district],
+    ['Modalitat', r.modalitat],
+    ['Preu (€)', r.modalitat === 'compra' ? r.preu : r.preu],
+    ['Unitat preu', r.modalitat === 'compra' ? 'venda' : '€/mes'],
+    ['Superfície m²', r.m2],
+    ['Alçada m', r.alcada],
+    ['Accés', r.planta],
+    ['Trifàsica', r.requisits.trifasica ? 'Sí' : 'No'],
+    ['Fibra', r.requisits.fibra ? 'Sí' : 'No'],
+    ['Moll càrrega', r.requisits.carrega ? 'Sí' : 'No'],
+    ['Climatització', r.requisits.aire ? 'Sí' : 'No'],
+    ['Parking', r.requisits.parking ? 'Sí' : 'No'],
+    ['Score cercador', r.score],
+    ['Portal', PORTALS[r.portal]?.name || r.portal],
+    ['Ref.', r.ref],
+    ['URL anunci', r.urlAnunci || ''],
+    ['Agent', r.contacte?.nom || ''],
+    ['Agència', r.contacte?.agencia || ''],
+    ['Telèfon', r.contacte?.telefon || ''],
+    ['Email', r.contacte?.email || ''],
+    ['Web', r.contacte?.web || ''],
+    ['Notes cercador', r.notesIA || ''],
+    ['Comentaris', r.comentaris || ''],
+  ];
+  const csv = rows.map(row => row.map(esc).join(';')).join('\r\n');
+  const bom = '\uFEFF'; // BOM per a Excel en UTF-8
+  const blob = new Blob([bom + csv], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `fitxa_${r.ref}_${r.address.replace(/[^a-zA-Z0-9]/g, '_').slice(0,30)}.csv`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+
+function downloadExcel(id) {
+  const r = currentResults.find(x => x.id === id);
+  if (!r) return;
+  const esc = v => String(v ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const row = (label, val) => `<Row><Cell><Data ss:Type="String">${esc(label)}</Data></Cell><Cell><Data ss:Type="String">${esc(val)}</Data></Cell></Row>`;
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">
+<Worksheet ss:Name="Fitxa local">
+<Table>
+<Row><Cell ss:StyleID="header"><Data ss:Type="String">Camp</Data></Cell><Cell ss:StyleID="header"><Data ss:Type="String">Valor</Data></Cell></Row>
+${row('Adreça', r.address)}
+${row('Districte', r.district)}
+${row('Modalitat', r.modalitat)}
+${row('Preu', r.modalitat === 'compra' ? r.preu + ' € (venda)' : r.preu + ' €/mes')}
+${row('Superfície', r.m2 + ' m²')}
+${row('Alçada', r.alcada + ' m')}
+${row('Accés', r.planta === 'peu_carrer' ? 'Peu de carrer' : r.planta === 'ascensor' ? 'Planta + ascensor' : 'Sense ascensor')}
+${row('Trifàsica', r.requisits.trifasica ? 'Sí' : 'No')}
+${row('Fibra', r.requisits.fibra ? 'Sí' : 'No')}
+${row('Moll càrrega', r.requisits.carrega ? 'Sí' : 'No')}
+${row('Climatització ind.', r.requisits.aire ? 'Sí' : 'No')}
+${row('Score adequació', r.score + '/100')}
+${row('Portal', PORTALS[r.portal]?.name || r.portal)}
+${row('Ref.', r.ref)}
+${row('URL anunci', r.urlAnunci || '')}
+${row('Agent', r.contacte?.nom || '')}
+${row('Agència', r.contacte?.agencia || '')}
+${row('Telèfon', r.contacte?.telefon || '')}
+${row('Email', r.contacte?.email || '')}
+${row('Web', r.contacte?.web || '')}
+${row('Notes cercador', r.notesIA || '')}
+${row('Comentaris anunciant', r.comentaris || '')}
+</Table>
+</Worksheet>
+</Workbook>`;
+  const blob = new Blob([xml], { type: 'application/vnd.ms-excel;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `fitxa_${r.ref}_${r.address.replace(/[^a-zA-Z0-9]/g,'_').slice(0,30)}.xls`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+
+function copiarText(text, label) {
+  try {
+    navigator.clipboard.writeText(text).then(() => {
+      mostrarToast(label + ' copiat: ' + text);
+    }).catch(() => {
+      const el = document.createElement('textarea');
+      el.value = text;
+      el.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+      document.body.appendChild(el);
+      el.select();
+      document.execCommand('copy');
+      document.body.removeChild(el);
+      mostrarToast(label + ' copiat: ' + text);
+    });
+  } catch(e) {
+    mostrarToast(label + ': ' + text);
+  }
+}
+
+function obrirEnllas(url) {
+  try {
+    window.open(url, '_blank', 'noopener,noreferrer');
+  } catch(e) {
+    copiarText(url, 'URL');
+  }
+}
+
+function mostrarToast(msg) {
+  let toast = document.getElementById('toast');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'toast';
+    toast.style.cssText = 'position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);padding:8px 16px;border-radius:20px;font-size:12px;font-family:DM Mono,monospace;z-index:9999;transition:opacity 0.3s;pointer-events:none;max-width:320px;text-align:center';
+    document.body.appendChild(toast);
+  }
+  toast.textContent = msg;
+  toast.style.opacity = '1';
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => { toast.style.opacity = '0'; }, 2500);
+}
+
+function downloadTots() {
+  if (!currentResults || currentResults.length === 0) {
+    mostrarToast('No hi ha resultats per exportar');
+    return;
+  }
+  const existing = document.getElementById('downloadMenuTots');
+  if (existing) existing.remove();
+
+  const menu = document.createElement('div');
+  menu.id = 'downloadMenuTots';
+  menu.style.cssText = 'position:fixed;z-index:9999;background:var(--bg2);border:1px solid var(--border2);border-radius:6px;box-shadow:0 4px 20px rgba(0,0,0,0.25);padding:6px;min-width:200px;font-family:DM Mono,monospace;font-size:12px;top:60px;right:16px';
+
+  const n = currentResults.length;
+  const options = [
+    { label: `📊 Excel — tots (${n} locals)`, fn: () => downloadTotsCsv('excel') },
+    { label: `📋 CSV — tots (${n} locals)`, fn: () => downloadTotsCsv('csv') },
+    { label: `✉️ Enviar per correu`, fn: () => enviarPerCorreu(null) },
+    { label: `✈️ Enviar per Telegram`, fn: () => enviarPerTelegram(null) },
+  ];
+
+  const title = document.createElement('div');
+  title.style.cssText = 'padding:6px 12px 8px;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text3);border-bottom:1px solid var(--border);margin-bottom:4px';
+  title.textContent = 'Exportar tots els resultats';
+  menu.appendChild(title);
+
+  options.forEach(opt => {
+    const btn = document.createElement('button');
+    btn.textContent = opt.label;
+    btn.style.cssText = 'display:block;width:100%;padding:8px 12px;background:none;border:none;color:var(--text2);cursor:pointer;text-align:left;border-radius:4px;transition:background 0.1s';
+    btn.onmouseover = () => btn.style.background = 'var(--bg3)';
+    btn.onmouseout  = () => btn.style.background = 'none';
+    btn.onclick = () => { menu.remove(); opt.fn(); };
+    menu.appendChild(btn);
+  });
+
+  document.body.appendChild(menu);
+  const close = (e) => { if (!menu.contains(e.target)) { menu.remove(); document.removeEventListener('click', close); }};
+  setTimeout(() => document.addEventListener('click', close), 100);
+}
+
+function downloadTotsCsv(format) {
+  const results = currentResults;
+  const headers = ['Adreça','Districte','Modalitat','Preu','Superfície m²','Alçada m',
+    'Accés','Trifàsica','Fibra','Moll càrrega','Climatització','Parking','Score',
+    'Portal','Ref.','URL anunci','Agent','Agència','Telèfon','Email','Web',
+    'Notes cercador','Comentaris'];
+
+  const row = (r) => [
+    r.address, r.district, r.modalitat,
+    r.modalitat === 'compra' ? formatPrice(r.preu) + ' €' : r.preu + ' €/mes',
+    r.m2, r.alcada,
+    r.planta === 'peu_carrer' ? 'Peu de carrer' : r.planta === 'ascensor' ? 'Planta + ascensor' : 'Sense ascensor',
+    r.requisits.trifasica ? 'Sí' : 'No',
+    r.requisits.fibra ? 'Sí' : 'No',
+    r.requisits.carrega ? 'Sí' : 'No',
+    r.requisits.aire ? 'Sí' : 'No',
+    r.requisits.parking ? 'Sí' : 'No',
+    r.score,
+    PORTALS[r.portal]?.name || r.portal,
+    r.ref, r.urlAnunci || '',
+    r.contacte?.nom || '', r.contacte?.agencia || '',
+    r.contacte?.telefon || '', r.contacte?.email || '', r.contacte?.web || '',
+    r.notesIA || '', r.comentaris || ''
+  ];
+
+  const esc = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const csv = [headers, ...results.map(row)].map(r => r.map(esc).join(';')).join('\r\n');
+  const bom = '\uFEFF';
+  const blob = new Blob([bom + csv], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `locals_sabadell_${new Date().toISOString().slice(0,10)}_${results.length}locals.csv`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  mostrarToast(`${results.length} locals exportats`);
+}
+
+function enviarPerCorreu(id) {
+  let subject, body;
+  if (id !== null) {
+    const r = currentResults.find(x => x.id === id);
+    if (!r) return;
+    const preu = r.modalitat === 'compra' ? formatPrice(r.preu) + ' €' : r.preu.toLocaleString('ca') + ' €/mes';
+    subject = 'Local: ' + r.address + ' — ' + preu;
+    body = 'LOCAL TROBAT\n\n'
+      + r.address + '\n' + r.district + '\n\n'
+      + 'Preu: ' + preu + '\n'
+      + 'Superfície: ' + r.m2 + ' m²\n'
+      + 'Alçada: ' + r.alcada + ' m\n'
+      + 'Trifàsica: ' + (r.requisits.trifasica ? 'Sí' : 'No') + '\n'
+      + 'Fibra: ' + (r.requisits.fibra ? 'Sí' : 'No') + '\n'
+      + 'Puntuació cercador: ' + r.score + '/100\n\n'
+      + (r.notesIA ? 'Notes: ' + r.notesIA + '\n\n' : '')
+      + (r.contacte ? 'CONTACTE\n' + r.contacte.nom + ' · ' + r.contacte.agencia + '\nTel: ' + r.contacte.telefon + '\nEmail: ' + r.contacte.email + '\n\n' : '')
+      + 'Anunci: ' + (r.urlAnunci || PORTALS[r.portal]?.url || '');
+  } else {
+    const n = currentResults.length;
+    subject = 'Agent Locals Sabadell — ' + n + ' locals trobats';
+    body = 'LOCALS TROBATS (' + n + ')\n\n'
+      + currentResults.map((r, i) => {
+          const preu = r.modalitat === 'compra' ? formatPrice(r.preu) + ' €' : r.preu.toLocaleString('ca') + ' €/mes';
+          return (i+1) + '. ' + r.address + '\n'
+            + '   ' + preu + ' · ' + r.m2 + ' m² · Score: ' + r.score + '/100\n'
+            + '   ' + (r.urlAnunci || PORTALS[r.portal]?.url || '');
+        }).join('\n\n');
+  }
+  const mailtoUrl = 'mailto:?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  try {
+    window.open(mailtoUrl, '_blank');
+    mostrarToast('Obrint client de correu...');
+  } catch(e) {
+    copiarText(body, 'Text copiat — enganxa\'l al correu');
+  }
+}
+
+function enviarPerTelegram(id) {
+  var token = '', chatId = '';
+  try { token = localStorage.getItem('tg_token') || ''; chatId = localStorage.getItem('tg_chat') || ''; } catch(e) {}
+
+  if (!token || !chatId) {
+    mostrarModalTelegram(id);
+    return;
+  }
+  enviarMissatgeTelegram(id, token, chatId);
+}
+
+function mostrarModalTelegram(idPendent) {
+  var existing = document.getElementById('tgModal');
+  if (existing) existing.remove();
+
+  var modal = document.createElement('div');
+  modal.id = 'tgModal';
+  modal.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:10000;display:flex;align-items:center;justify-content:center;padding:24px';
+
+  var box = document.createElement('div');
+  box.style.cssText = 'background:var(--bg2);border:1px solid var(--border2);border-radius:8px;padding:24px;max-width:420px;width:100%;font-family:DM Mono,monospace;font-size:13px';
+
+  var savedToken = ''; var savedChat = '';
+  try { savedToken = localStorage.getItem('tg_token') || ''; savedChat = localStorage.getItem('tg_chat') || ''; } catch(e) {}
+
+  box.innerHTML = '<div style="font-family:Inter,sans-serif;font-weight:700;font-size:15px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text);margin-bottom:16px">✈️ Configurar Telegram</div>'
+    + '<div style="font-size:12px;color:var(--text3);margin-bottom:16px;line-height:1.7">'
+    + '1. Obre Telegram → @BotFather → <code>/newbot</code> → copia el <b>Token</b><br>'
+    + '2. Obre el bot → <code>/start</code><br>'
+    + '3. Accedeix a <code>api.telegram.org/bot{TOKEN}/getUpdates</code> → copia el <b>chat.id</b>'
+    + '</div>'
+    + '<label style="display:block;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text3);margin-bottom:4px">Bot Token</label>'
+    + '<input id="tgTokenInput" type="password" value="' + savedToken + '" placeholder="123456:ABCdef..." style="width:100%;background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:DM Mono,monospace;font-size:12px;padding:8px 10px;border-radius:4px;outline:none;margin-bottom:12px;box-sizing:border-box">'
+    + '<label style="display:block;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;color:var(--text3);margin-bottom:4px">Chat ID</label>'
+    + '<input id="tgChatInput" type="text" value="' + savedChat + '" placeholder="-100123456789" style="width:100%;background:var(--bg3);border:1px solid var(--border);color:var(--text);font-family:DM Mono,monospace;font-size:12px;padding:8px 10px;border-radius:4px;outline:none;margin-bottom:16px;box-sizing:border-box">'
+    + '<div style="display:flex;gap:8px">'
+    + '<button id="tgSaveBtn" style="flex:1;padding:9px;background:var(--accent);border:none;border-radius:4px;color:#ffffff;font-family:DM Mono,monospace;font-size:12px;cursor:pointer;letter-spacing:0.06em;text-transform:uppercase">Guardar i enviar</button>'
+    + '<button id="tgCancelBtn" style="padding:9px 14px;background:var(--bg3);border:1px solid var(--border2);border-radius:4px;color:var(--text3);font-family:DM Mono,monospace;font-size:12px;cursor:pointer">Cancel·lar</button>'
+    + '</div>'
+    + '<div id="tgStatus" style="margin-top:10px;font-size:11px;min-height:16px"></div>';
+
+  modal.appendChild(box);
+  document.body.appendChild(modal);
+
+  document.getElementById('tgCancelBtn').onclick = function() { modal.remove(); };
+  modal.onclick = function(e) { if (e.target === modal) modal.remove(); };
+
+  document.getElementById('tgSaveBtn').onclick = function() {
+    var t = document.getElementById('tgTokenInput').value.trim();
+    var c = document.getElementById('tgChatInput').value.trim();
+    if (!t || !c) { document.getElementById('tgStatus').textContent = 'Cal emplenar els dos camps.'; return; }
+    try { localStorage.setItem('tg_token', t); localStorage.setItem('tg_chat', c); } catch(e) {}
+    document.getElementById('tgStatus').textContent = 'Enviant...';
+    enviarMissatgeTelegram(idPendent, t, c, function(ok, msg) {
+      if (ok) { modal.remove(); mostrarToast('Enviat a Telegram!'); }
+      else { document.getElementById('tgStatus').style.color = 'var(--red)'; document.getElementById('tgStatus').textContent = 'Error: ' + msg; }
+    });
+  };
+}
+
+function enviarMissatgeTelegram(id, token, chatId, callback) {
+  var text;
+  if (id !== null) {
+    var r = currentResults.find(function(x) { return x.id === id; });
+    if (!r) { if (callback) callback(false, 'Local no trobat'); return; }
+    var preu = r.modalitat === 'compra' ? formatPrice(r.preu) + ' €' : r.preu.toLocaleString('ca') + ' €/mes';
+    text = '🏭 *' + r.address + '*\n_' + r.district + '_\n\n'
+      + '💶 ' + preu + ' · ' + r.m2 + ' m²\n'
+      + '📊 Puntuació: *' + r.score + '/100*\n'
+      + (r.requisits.trifasica ? '✓ Trifàsica  ' : '') + (r.requisits.fibra ? '✓ Fibra' : '') + '\n'
+      + 'Alçada: ' + r.alcada + 'm\n\n'
+      + (r.notesIA ? r.notesIA.slice(0, 300) + '\n\n' : '')
+      + '🔗 ' + (r.urlAnunci || (PORTALS[r.portal] ? PORTALS[r.portal].url : '') || '');
+  } else {
+    var n = currentResults.length;
+    text = '🏭 *Agent Locals Sabadell — ' + n + ' locals*\n\n'
+      + currentResults.slice(0, 8).map(function(r, i) {
+          var preu = r.modalitat === 'compra' ? formatPrice(r.preu) + ' €' : r.preu.toLocaleString('ca') + ' €/mes';
+          return (i+1) + '. ' + r.address + '\n   ' + preu + ' · ' + r.m2 + 'm² · ' + r.score + '/100\n   ' + (r.urlAnunci || '');
+        }).join('\n\n')
+      + (n > 8 ? '\n\n_...i ' + (n-8) + ' locals més_' : '');
+  }
+
+  var apiUrl = 'https://api.telegram.org/bot' + token + '/sendMessage';
+  fetch(apiUrl, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ chat_id: chatId, text: text, parse_mode: 'Markdown', disable_web_page_preview: false })
+  }).then(function(resp) { return resp.json(); })
+    .then(function(data) {
+      if (data.ok) { if (callback) callback(true, ''); else mostrarToast('Enviat a Telegram!'); }
+      else { if (callback) callback(false, data.description || 'Error desconegut'); else mostrarToast('Error Telegram: ' + (data.description || '')); }
+    })
+    .catch(function(e) {
+      if (callback) callback(false, e.message);
+      else mostrarToast('Error connexió Telegram');
+    });
+}
+
+function obrirGoogleMaps(id) {
+  const r = currentResults.find(x => x.id === id);
+  if (!r) return;
+  let url;
+  if (r.coords) {
+    url = 'https://www.google.com/maps?q=' + r.coords[0] + ',' + r.coords[1] + '&z=17';
+  } else {
+    url = 'https://www.google.com/maps/search/' + encodeURIComponent(r.address + ', Sabadell');
+  }
+  obrirEnllas(url);
+}
+
+function obrirGoogleMapsTots() {
+  const first = currentResults.find(r => r.coords);
+  const url = first
+    ? 'https://www.google.com/maps?q=' + first.coords[0] + ',' + first.coords[1] + '&z=14'
+    : 'https://www.google.com/maps/search/locals+comercials+naus+industrials+Sabadell';
+  obrirEnllas(url);
+}
+
+function initMapDOM(){}
+function renderMap(){}
+function drawMap(){}
+function lngLatToXY(){return{x:0,y:0};}
+function mapZoom(){}
+function mapFitAll(){}
+function hitTest(){return null;}
+function checkHover(){}
+
+function initMapDOM(){}
+function renderMap(){}
+function drawMap(){}
+function lngLatToXY(){return{x:0,y:0};}
+function mapZoom(){}
+function mapFitAll(){}
+function hitTest(){return null;}
+function checkHover(){}
+function locateOnMap(id) {
+  const r = currentResults.find(x => x.id === id);
+  if (!r || !r.coords) return;
+  setView('map');
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    if (!mapState) return;
+    mapState.cx = r.coords[1];
+    mapState.cy = r.coords[0];
+    mapState.scale = Math.max(mapState.scale, 28000);
+    mapState.hoverId = id;
+    drawMap();
+    const canvas = document.getElementById('mapCanvas');
+    if (!canvas) return;
+    const { x, y } = lngLatToXY(r.coords[1], r.coords[0]);
+    const tt = document.getElementById('mapTooltip');
+    const preuStr = r.modalitat === 'compra' ? formatPrice(r.preu) + ' €' : r.preu.toLocaleString('ca') + ' €/mes';
+    document.getElementById('ttAddr').textContent = r.address;
+    document.getElementById('ttDist').textContent = r.district;
+    document.getElementById('ttPrice').textContent = preuStr + ' · ' + r.m2 + ' m²';
+    document.getElementById('ttBtn').onclick = () => { setView('grid'); setTimeout(() => openModal(id), 150); };
+    tt.style.display = 'block';
+    tt.style.left = Math.min(x + 16, canvas.width - 230) + 'px';
+    tt.style.top = Math.max(4, y - 60) + 'px';
+  }));
+}
+
+function formatPrice(p) {
+  return Math.round(p).toLocaleString('ca');
+}
+
+function openModal(id) {
+  const r = currentResults.find(x => x.id === id);
+  if (!r) return;
+
+  const portal = PORTALS[r.portal];
+  const modalContent = document.getElementById('modalContent');
+  modalContent.innerHTML = `
+    <div class="modal-header">
+      <div>
+        <div class="modal-title">${r.address}</div>
+        <div class="modal-district">${r.district} · Ref. ${r.ref}</div>
+      </div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+        <div class="modal-price">${r.modalitat === 'compra' ? formatPrice(r.preu) + ' €' : r.preu.toLocaleString('ca') + ' €/mes'}</div>
+        <div class="score-note">
+          <span class="score-val ${getScoreClass(r.score)}">${r.score}/100</span>
+          <span>puntuació cercador</span>
+        </div>
+      </div>
+      <div class="tags-row">
+        ${r.tags.map(t => `<span class="tag">${t}</span>`).join('')}
+      </div>
+
+      <div class="modal-section-title">Superfície i distribució</div>
+      ${r.zonesDeclarades && r.zones ? `
+      <div style="font-size:11px;color:var(--text3);margin-bottom:10px;padding:6px 10px;background:var(--bg3);border-radius:4px;border-left:3px solid var(--green)">
+        Distribució declarada per l'anunciant.
+      </div>
+      <div class="modal-zones">
+        <div class="modal-zone-card">
+          <div class="mzc-name">Oficina</div>
+          <div class="mzc-val">${r.zones.oficina} m²</div>
+        </div>
+        <div class="modal-zone-card">
+          <div class="mzc-name">Laboratori</div>
+          <div class="mzc-val">${r.zones.lab} m²</div>
+        </div>
+        <div class="modal-zone-card">
+          <div class="mzc-name">Magatzem</div>
+          <div class="mzc-val">${r.zones.magatzem} m²</div>
+        </div>
+        <div class="modal-zone-card" style="border-color:var(--accent)">
+          <div class="mzc-name">Total declarat</div>
+          <div class="mzc-val">${r.zones.oficina + r.zones.lab + r.zones.magatzem} m²</div>
+        </div>
+      </div>` : `
+      <div style="padding:16px;background:var(--bg3);border-radius:6px;border:1px solid var(--border);text-align:center">
+        <div style="font-size:28px;font-weight:700;font-family:'Syne',sans-serif;color:var(--text)">${r.m2} m²</div>
+        <div style="font-size:12px;color:var(--text3);margin-top:4px">Superfície total declarada · Distribució interior no especificada</div>
+      </div>`}
+
+      <div class="modal-section-title">Especificacions tècniques</div>
+      <div class="modal-specs-grid">
+        <div class="modal-spec">
+          <div class="msp-label">Superfície total</div>
+          <div class="msp-val">${r.m2} m²</div>
+        </div>
+        <div class="modal-spec">
+          <div class="msp-label">Alçada lliure</div>
+          <div class="msp-val">${r.alcada} m</div>
+        </div>
+        <div class="modal-spec">
+          <div class="msp-label">Accés / Planta</div>
+          <div class="msp-val" style="color:${r.planta==='peu_carrer'?'var(--green)':r.planta==='ascensor'?'var(--blue)':'var(--red)'}">${r.planta==='peu_carrer'?'Peu de carrer':r.planta==='ascensor'?'Planta amb ascensor':'Sense ascensor'}</div>
+        </div>
+        <div class="modal-spec">
+          <div class="msp-label">Aparcament proper</div>
+          <div class="msp-val">${r.parkingProper.tipus==='inclos'?'Inclòs al local':r.parkingProper.tipus==='public'?'Públic a '+r.parkingProper.distancia+'m':'Zona carrer a '+r.parkingProper.distancia+'m'}</div>
+        </div>
+        <div class="modal-spec">
+          <div class="msp-label">Connexió trifàsica</div>
+          <div class="msp-val" style="color:${r.requisits.trifasica?'var(--green)':'var(--red)'}">${r.requisits.trifasica ? 'Disponible' : 'No disponible'}</div>
+        </div>
+        <div class="modal-spec">
+          <div class="msp-label">Fibra òptica</div>
+          <div class="msp-val" style="color:${r.requisits.fibra?'var(--green)':'var(--red)'}">${r.requisits.fibra ? 'Disponible' : 'No disponible'}</div>
+        </div>
+        <div class="modal-spec">
+          <div class="msp-label">Moll de càrrega</div>
+          <div class="msp-val">${r.requisits.carrega ? 'Sí' : 'No'}</div>
+        </div>
+        <div class="modal-spec">
+          <div class="msp-label">Aparcament inclòs</div>
+          <div class="msp-val">${r.requisits.parking ? 'Sí' : 'No'}</div>
+        </div>
+      </div>
+
+      <div class="modal-section-title">Puntuació cercador — ${r.score}/100</div>
+      <div style="background:var(--bg3);border:1px solid var(--border);border-radius:6px;padding:12px 14px">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px 16px;font-size:11px">
+          ${[
+            { label: 'Superfície en rang', pts: 15, ok: r.m2 >= 120 && r.m2 <= 600 },
+            { label: 'Peu de carrer',      pts: 15, ok: r.planta === 'peu_carrer' },
+            { label: 'Climatització ind.', pts: 12, ok: r.requisits.aire },
+            { label: 'Bany',               pts: 12, ok: r.requisits.bany },
+            { label: 'Cuina / office',     pts: 10, ok: r.requisits.cuina },
+            { label: 'Parking / aparcam.', pts: 10, ok: r.requisits.parking },
+            { label: 'Preu < 1.000€/mes',  pts: 15, ok: r.preu < 1000 },
+            { label: 'Preu < 1.500€/mes',  pts: 10, ok: r.preu >= 1000 && r.preu < 1500 },
+            { label: 'Fibra òptica',       pts: 8,  ok: r.requisits.fibra },
+            { label: 'Accés vehicles',     pts: 5,  ok: r.requisits.acces },
+            { label: 'Moll de càrrega',    pts: 5,  ok: r.requisits.carrega },
+            { label: 'Trifàsica',          pts: 3,  ok: r.requisits.trifasica },
+            { label: 'Alçada ≥ 4m',        pts: 5,  ok: r.alcada >= 4 },
+            { label: 'Alçada ≥ 5m (bonus)',pts: 3,  ok: r.alcada >= 5 },
+          ].map(function(c) {
+            var color = c.ok ? 'var(--green)' : 'var(--text3)';
+            var icon = c.ok ? '✓' : '–';
+            var ptsTxt = c.ok ? '+' + c.pts + ' pts' : '0 pts';
+            return '<div style="display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px solid var(--border)">'
+              + '<span style="color:' + color + '">' + icon + ' ' + c.label + '</span>'
+              + '<span style="color:' + (c.ok ? 'var(--green)' : 'var(--text3)') + ';font-weight:' + (c.ok ? '600' : '400') + '">' + ptsTxt + '</span>'
+              + '</div>';
+          }).join('')}
+        </div>
+        <div style="margin-top:8px;padding-top:8px;border-top:2px solid var(--border2);display:flex;justify-content:space-between;font-size:12px;font-weight:600">
+          <span style="color:var(--text2)">Total</span>
+          <span style="color:var(--accent);font-size:14px">${r.score}/100</span>
+        </div>
+      </div>
+
+      <div class="modal-section-title">Notes del cercador</div>
+      <div class="modal-notes">${r.notesIA || r.notes || '—'}</div>
+
+      ${r.comentaris ? `
+      <div class="modal-section-title">Comentaris de l'anunciant</div>
+      <div style="background:var(--bg3);border:1px solid var(--border);border-left:3px solid var(--border2);border-radius:0 6px 6px 0;padding:12px 14px;font-size:13px;color:var(--text2);line-height:1.7">${r.comentaris}</div>` : ''}
+
+      ${r.contacte ? `
+      <div class="modal-section-title">Contacte</div>
+      <div style="background:var(--bg3);border:1px solid var(--border);border-radius:6px;overflow:hidden">
+        <div style="padding:12px 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px">
+          <div style="width:36px;height:36px;background:rgba(232,197,71,0.12);border:1px solid rgba(232,197,71,0.25);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0">👤</div>
+          <div>
+            <div style="font-size:13px;font-weight:500;color:var(--text);font-family:'Syne',sans-serif">${r.contacte.nom}</div>
+            <div style="font-size:11px;color:var(--text3);margin-top:1px">${r.contacte.agencia}</div>
+          </div>
+        </div>
+        <div style="padding:12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:11px">
+          <div><span style="color:var(--text3);display:block;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:3px">Telèfon</span>
+            <button onclick="copiarText('${r.contacte.telefon}','Telèfon')" style="background:none;border:none;cursor:pointer;color:var(--text);font-size:11px;padding:0;font-family:'DM Mono',monospace;display:flex;align-items:center;gap:5px;text-align:left">
+              <span>📞</span>${r.contacte.telefon} <span style="font-size:9px;color:var(--text3)">(copiar)</span>
+            </button>
+          </div>
+          <div><span style="color:var(--text3);display:block;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:3px">Email</span>
+            <button onclick="copiarText('${r.contacte.email}','Email')" style="background:none;border:none;cursor:pointer;color:var(--text);font-size:11px;padding:0;font-family:'DM Mono',monospace;display:flex;align-items:center;gap:5px;text-align:left;word-break:break-all">
+              <span>✉️</span>${r.contacte.email} <span style="font-size:9px;color:var(--text3)">(copiar)</span>
+            </button>
+          </div>
+          ${r.contacte.web ? `<div><span style="color:var(--text3);display:block;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:3px">Web</span>
+            <button onclick="obrirEnllas('${r.contacte.web}')" style="background:none;border:none;cursor:pointer;color:var(--accent);font-size:11px;padding:0;font-family:'DM Mono',monospace;display:flex;align-items:center;gap:5px">
+              <span>🌐</span>${r.contacte.web.replace('https://','')}</button>
+          </div>` : ''}
+          ${r.contacte.whatsapp ? `<div><span style="color:var(--text3);display:block;font-size:10px;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:3px">WhatsApp</span>
+            <button onclick="obrirEnllas('https://wa.me/${r.contacte.whatsapp}?text=Hola,%20m\\'interessa%20el%20local%20a%20${encodeURIComponent(r.address)}')" style="background:none;border:none;cursor:pointer;color:var(--text);font-size:11px;padding:0;font-family:'DM Mono',monospace;display:flex;align-items:center;gap:5px">
+              <span>💬</span>Obrir WhatsApp</button>
+          </div>` : ''}
+        </div>
+        <div style="padding:10px 16px;border-top:1px solid var(--border);display:flex;gap:8px">
+          <button onclick="copiarText('${r.contacte.telefon}','Telèfon')" style="flex:1;padding:7px;background:var(--bg2);border:1px solid var(--border2);border-radius:4px;color:var(--text2);font-size:11px;text-align:center;cursor:pointer;font-family:'DM Mono',monospace;transition:border-color 0.15s" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border2)'">📞 Copiar tel.</button>
+          ${r.contacte.whatsapp ? `<button onclick="obrirEnllas('https://wa.me/${r.contacte.whatsapp}?text=Hola,%20m\\'interessa%20el%20local%20a%20${encodeURIComponent(r.address)}')" style="flex:1;padding:7px;background:#25d366;border:1px solid #25d366;border-radius:4px;color:#fff;font-size:11px;text-align:center;cursor:pointer;font-family:'DM Mono',monospace">💬 WhatsApp</button>` : ''}
+          <button onclick="copiarText('${r.contacte.email}','Email')" style="flex:1;padding:7px;background:var(--bg2);border:1px solid var(--border2);border-radius:4px;color:var(--text2);font-size:11px;text-align:center;cursor:pointer;font-family:'DM Mono',monospace;transition:border-color 0.15s" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border2)'">✉️ Copiar email</button>
+        </div>
+      </div>` : ''}
+
+      <div class="modal-links">
+        <button class="btn-portal" onclick="obrirEnllas('${r.urlAnunci || portal.url}')">Veure anunci a ${portal.name} ↗</button>
+        <button class="btn-portal alt" onclick="closeModal()">Tancar</button>
+      </div>
+    </div>
+  `;
+
+  var _mo=document.getElementById('modalOverlay'); if(_mo) _mo.classList.add('open');
+}
+
+function closeModal(e) {
+  if (!e || e.target === document.getElementById('modalOverlay')) {
+    var _moc=document.getElementById('modalOverlay'); if(_moc) _moc.classList.remove('open');
+  }
+}
+
+function toggleCompare(id) {
+  if (selectedForCompare.has(id)) {
+    selectedForCompare.delete(id);
+    document.getElementById('cmpBtn' + id).textContent = '+ Comparar';
+    document.getElementById('cmpBtn' + id).style.color = '';
+  } else {
+    if (selectedForCompare.size >= 3) {
+      alert('Màxim 3 locals per comparar. Elimina un de la selecció per afegir-ne un altre.');
+      return;
+    }
+    selectedForCompare.add(id);
+    document.getElementById('cmpBtn' + id).textContent = '✓ Seleccionat';
+    document.getElementById('cmpBtn' + id).style.color = 'var(--accent)';
+  }
+  updateCompareBar();
+}
+
+function updateCompareBar() {
+  const bar = document.getElementById('compareBar');
+  const label = document.getElementById('compareLabel');
+  if (selectedForCompare.size > 0) {
+    bar.classList.add('visible');
+    label.textContent = selectedForCompare.size + ' local' + (selectedForCompare.size > 1 ? 's' : '') + ' seleccionat' + (selectedForCompare.size > 1 ? 's' : '') + ' per comparar';
+  } else {
+    bar.classList.remove('visible');
+  }
+}
+
+function clearCompare() {
+  selectedForCompare.clear();
+  document.querySelectorAll('[id^="cmpBtn"]').forEach(b => {
+    b.textContent = '+ Comparar';
+    b.style.color = '';
+  });
+  updateCompareBar();
+}
+
+function openCompare() {
+  const ids = Array.from(selectedForCompare);
+  const items = ids.map(id => currentResults.find(r => r.id === id)).filter(Boolean);
+  if (items.length < 2) { alert('Selecciona almenys 2 locals per comparar.'); return; }
+
+  const rows = ['Preu', 'Superfície', 'Alçada', 'Trifàsica', 'Fibra', 'Aparcament', 'Puntuació cercador'];
+  const vals = (r) => [
+    r.modalitat === 'compra' ? formatPrice(r.preu) + ' €' : r.preu.toLocaleString('ca') + ' €/mes',
+    r.m2 + ' m²',
+    r.alcada + ' m',
+    r.requisits.trifasica ? '✓' : '✗',
+    r.requisits.fibra ? '✓' : '✗',
+    r.requisits.parking ? '✓' : '✗',
+    r.score + ' / 100'
+  ];
+
+  const modalContent = document.getElementById('modalContent');
+  modalContent.innerHTML = `
+    <div class="modal-header">
+      <div><div class="modal-title">Comparativa de locals</div></div>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <table style="width:100%;border-collapse:collapse;font-size:12px">
+        <thead>
+          <tr>
+            <th style="text-align:left;padding:8px 0;color:var(--text3);font-weight:400;font-size:10px;letter-spacing:0.1em;text-transform:uppercase;border-bottom:1px solid var(--border)">Paràmetre</th>
+            ${items.map(r => `<th style="text-align:center;padding:8px 6px;color:var(--accent);font-weight:500;border-bottom:1px solid var(--border)">${r.address.split(',')[0]}</th>`).join('')}
+          </tr>
+        </thead>
+        <tbody>
+          ${rows.map((row, i) => `
+            <tr style="border-bottom:1px solid var(--border)">
+              <td style="padding:8px 0;color:var(--text3)">${row}</td>
+              ${items.map(r => `<td style="text-align:center;padding:8px 6px;color:var(--text)">${vals(r)[i]}</td>`).join('')}
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+      <div class="modal-links" style="margin-top:20px">
+        <button class="btn-portal alt" onclick="closeModal()" style="flex:1">Tancar</button>
+      </div>
+    </div>
+  `;
+  var _mo=document.getElementById('modalOverlay'); if(_mo) _mo.classList.add('open');
+}
+
+function sortResults() {
+  const sort = document.getElementById('sortBy').value;
+  let sorted = [...currentResults];
+  if (sort === 'score') sorted.sort((a, b) => b.score - a.score);
+  else if (sort === 'price_asc') sorted.sort((a, b) => a.preu - b.preu);
+  else if (sort === 'price_desc') sorted.sort((a, b) => b.preu - a.preu);
+  else if (sort === 'm2_desc') sorted.sort((a, b) => b.m2 - a.m2);
+  renderResults(sorted);
+}
+
+function setView(v) {
+  currentView = v;
+  var toggleEl = function(id, active) {
+    var el = document.getElementById(id);
+    if (el) el.classList.toggle('active', active);
+  };
+  toggleEl('btnGrid', v === 'grid');
+  toggleEl('btnList', v === 'list');
+
+  var grid = document.getElementById('resultsGrid');
+  var mapDiv = document.getElementById('mapContainer');
+
+  if (v === 'map') {
+    if (grid) grid.style.display = 'none';
+    if (mapDiv) {
+      mapDiv.classList.add('visible');
+      requestAnimationFrame(function() { requestAnimationFrame(function() { renderMap(currentResults); }); });
+    }
+  } else {
+    if (mapDiv) mapDiv.classList.remove('visible');
+    if (grid) {
+      grid.style.display = '';
+      grid.style.gridTemplateColumns = v === 'list' ? '1fr' : 'repeat(auto-fill, minmax(300px, 1fr))';
+    }
+  }
+}
+
+function toggleTheme() {
+  const dark = document.body.classList.toggle('dark');
+  document.getElementById('themeToggle').textContent = dark ? '🌙' : '☀️';
+  if (mapState) drawMap();
+}
+
+function fmtM2(v) { return v.toLocaleString('ca') + ' m²'; }
+function fmtEur(v) { return v.toLocaleString('ca') + ' €'; }
+
+function toggleZonesSabadell() {
+  const m = document.getElementById('inputMunicipi').value.trim().toLowerCase();
+  const wrap = document.getElementById('zonesSabadellWrap');
+  if (wrap) wrap.style.display = (m === '' || m === 'sabadell') ? '' : 'none';
+}
+
+function updateHeaderSub() {
+  const us = document.getElementById('usLocal').value.trim();
+  const persones = document.getElementById('selPersones').value;
+  const municipi = document.getElementById('inputMunicipi').value.trim() || 'Sabadell';
+  let parts = [];
+  if (us) parts.push(us.length > 40 ? us.slice(0, 38) + '…' : us);
+  if (persones) parts.push(persones + (persones === '1' ? ' persona' : ' persones'));
+  parts.push(municipi);
+  document.getElementById('headerSub').textContent = parts.join(' · ');
+}
+
+function updateZoneTotal() {
+  const ofi = parseInt(document.getElementById('slOfi').value) || 0;
+  const lab = parseInt(document.getElementById('slLab').value) || 0;
+  const mag = parseInt(document.getElementById('slMag').value) || 0;
+  const rec = parseInt(document.getElementById('slRec').value) || 0;
+  document.getElementById('valOfi').textContent = ofi + ' m²';
+  document.getElementById('valLab').textContent = lab + ' m²';
+  document.getElementById('valMag').textContent = mag + ' m²';
+  document.getElementById('valRec').textContent = rec + ' m²';
+  const total = ofi + lab + mag + rec;
+  document.getElementById('valZoneTotal').textContent = total + ' m²';
+  document.getElementById('valZoneTotal').style.color = total === 0 ? 'var(--text3)' : 'var(--accent)';
+}
+
+function updateDual(type) {
+  const minEl = document.getElementById(type + 'RangeMin');
+  const maxEl = document.getElementById(type + 'RangeMax');
+  const fill  = document.getElementById(type + 'Fill');
+  const minLab = document.getElementById(type + 'ValMin');
+  const maxLab = document.getElementById(type + 'ValMax');
+  const absMin = parseInt(minEl.min);
+  const absMax = parseInt(minEl.max);
+
+  let lo = parseInt(minEl.value);
+  let hi = parseInt(maxEl.value);
+  const gap = type === 'm2' ? 30 : 100;
+  if (lo > hi - gap) { lo = hi - gap; minEl.value = lo; }
+  if (hi < lo + gap) { hi = lo + gap; maxEl.value = hi; }
+
+  const pctLo = (lo - absMin) / (absMax - absMin) * 100;
+  const pctHi = (hi - absMin) / (absMax - absMin) * 100;
+  fill.style.left = pctLo + '%';
+  fill.style.width = (pctHi - pctLo) + '%';
+
+  if (type === 'm2') {
+    minLab.textContent = fmtM2(lo);
+    maxLab.textContent = fmtM2(hi);
+  } else {
+    minLab.textContent = fmtEur(lo);
+    maxLab.textContent = fmtEur(hi);
+  }
+}
+
+function setM2Mode(mode) {
+  var _m2e=document.getElementById('m2ModeExact'); if(_m2e) _m2e.classList.toggle('active', mode==='exact');
+  var _m2r=document.getElementById('m2ModeRange'); if(_m2r) _m2r.classList.toggle('active', mode==='range');
+  document.getElementById('m2Exact').style.display = mode === 'exact' ? 'block' : 'none';
+  document.getElementById('m2Range').style.display = mode === 'range' ? 'block' : 'none';
+}
+
+function setPreuMode(mode) {
+  var _pre=document.getElementById('preuModeExact'); if(_pre) _pre.classList.toggle('active', mode==='exact');
+  var _prr=document.getElementById('preuModeRange'); if(_prr) _prr.classList.toggle('active', mode==='range');
+  document.getElementById('preuExact').style.display = mode === 'exact' ? 'block' : 'none';
+  document.getElementById('preuRange').style.display = mode === 'range' ? 'block' : 'none';
+}
+
+updateDual('m2');
+updateDual('preu');
+
+const SCHEDULE_INFO = {
+  manual:    { label: 'Manual', desc: 'La cerca s\'executa només quan tu ho demanes. Cap automatització activa.' },
+  daily:     { label: 'Diàriament', desc: 'Execució cada dia a les 8:00h. Recomanat per a mercats molt actius o urgència alta.' },
+  weekly:    { label: 'Setmanalment', desc: 'Execució cada dilluns a les 8:00h. Opció per defecte — equilibri entre freqüència i soroll.' },
+  biweekly:  { label: 'Quinzenalment', desc: 'Execució els dies 1 i 15 de cada mes. Per a cerques sense urgència immediata.' },
+  monthly:   { label: 'Mensualment', desc: 'Execució el primer dia de cada mes. Per a planificació a llarg termini.' }
+};
+
+function updateScheduleInfo() {
+  const val = document.getElementById('selPeriode').value;
+  const info = SCHEDULE_INFO[val];
+  document.getElementById('scheduleInfo').innerHTML =
+    `<span style="color:var(--accent);font-weight:500">${info.label}</span> · ${info.desc}`;
+}
+
+let customPortals = [];
+
+function addCustomPortal() {
+  const name = document.getElementById('newPortalName').value.trim();
+  const url  = document.getElementById('newPortalUrl').value.trim();
+  if (!name || !url) return;
+  const id = 'custom_' + Date.now();
+  customPortals.push({ id, name, url });
+  document.getElementById('newPortalName').value = '';
+  document.getElementById('newPortalUrl').value = '';
+  renderCustomPortals();
+}
+
+function removeCustomPortal(id) {
+  customPortals = customPortals.filter(p => p.id !== id);
+  renderCustomPortals();
+}
+
+function renderCustomPortals() {
+  const container = document.getElementById('customPortalsList');
+  if (customPortals.length === 0) { container.innerHTML = ''; return; }
+  container.innerHTML = customPortals.map(p => `
+    <div style="display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid var(--border)">
+      <input type="checkbox" checked id="chk_${p.id}" style="accent-color:var(--accent);flex-shrink:0">
+      <div style="flex:1;min-width:0">
+        <div style="font-size:12px;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${p.name}</div>
+        <a href="${p.url}" target="_blank" style="font-size:10px;color:var(--text3);text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block">${p.url}</a>
+      </div>
+      <button onclick="removeCustomPortal('${p.id}')" style="background:none;border:none;color:var(--text3);cursor:pointer;font-size:14px;padding:0 2px;flex-shrink:0">✕</button>
+    </div>
+  `).join('');
+}
+
+updateScheduleInfo();
+
+const SEARCH_STEPS = [
+  [10, "Connectant amb Idealista...", "Cercant naus i locals industrials a Sabadell"],
+  [28, "Accedint a Fotocasa...", "Filtrant per superfície i requisits tècnics"],
+  [48, "Consultant nau.cat / Localret...", "Verificant disponibilitat trifàsica i fibra"],
+  [65, "Consultant BPIME...", "Creuant dades de polígons industrials"],
+  [80, "Analitzant resultats...", "Calculant puntuació d'adequació per perfil electrònica"],
+  [92, "Aplicant filtres de zona i preu...", "Generant ranking final"],
+  [100, "Cerca completada", "Resultats llests"]
+];
+
+function runSearch() {
+  tancarFiltres();
+  var mw = document.querySelector('.mobile-welcome');
+  if (mw) mw.style.display = 'none';
+  document.getElementById('welcomeState').style.display = 'none';
+  document.getElementById('resultsState').style.display = 'none';
+  document.getElementById('loadingState').style.display = 'block';
+
+  let step = 0;
+  const interval = setInterval(() => {
+    if (step >= SEARCH_STEPS.length) {
+      clearInterval(interval);
+      finishSearch();
+      return;
+    }
+    const [pct, label, sub] = SEARCH_STEPS[step];
+    document.getElementById('loadBar').style.width = pct + '%';
+    document.getElementById('loadLabel').textContent = label;
+    document.getElementById('loadStep').textContent = sub;
+    step++;
+  }, 520);
+}
+
+function finishSearch() {
+  let minM2, maxM2, minPreu, maxPreu;
+
+  var _m2ex = document.getElementById('m2ModeExact');
+  if (_m2ex && _m2ex.classList.contains('active')) {
+    const v = parseInt(document.getElementById('exactM2').value) || 200;
+    minM2 = Math.round(v * 0.8); maxM2 = Math.round(v * 1.2);
+  } else {
+    minM2 = parseInt(document.getElementById('m2RangeMin').value) || 0;
+    maxM2 = parseInt(document.getElementById('m2RangeMax').value) || 9999;
+  }
+
+  var _prex = document.getElementById('preuModeExact');
+  if (_prex && _prex.classList.contains('active')) {
+    const v = parseInt(document.getElementById('exactPreu').value) || 1500;
+    minPreu = Math.round(v * 0.85); maxPreu = Math.round(v * 1.15);
+  } else {
+    minPreu = parseInt(document.getElementById('preuRangeMin').value) || 0;
+    maxPreu = parseInt(document.getElementById('preuRangeMax').value) || 99999;
+  }
+
+  const params = {
+    minM2, maxM2, minPreu, maxPreu,
+    lloguer: document.getElementById('chkLloguer').checked,
+    compra: document.getElementById('chkCompra').checked,
+    municipi: document.getElementById('inputMunicipi').value.trim() || 'Sabadell',
+    zonaEsp: document.getElementById('inputZonaEsp').value.trim(),
+    zonaSabadell: document.getElementById('selZonaSabadell')?.value || '',
+  };
+
+  currentResults = (window._dadesProduccio && window._dadesProduccio.length > 0)
+    ? filtrarResultats(window._dadesProduccio, params)
+    : generateMockResults(params);
+  currentResults.sort((a, b) => b.score - a.score);
+
+  document.getElementById('loadingState').style.display = 'none';
+  document.getElementById('resultsState').style.display = 'flex';
+
+  const allPortalIds = ['idealista','fotocasa','localret','bpime','habitaclia','pisoscom','masachs','incasol','enalquiler','yalocales','locanex','wallapop','milanuncios','infonegocio','ajuntament','nolkers','flamat','agincat','apigs','espaipropi','cameva','nostrallar','century21','jcimmobles'];
+  const portalIdMap = { idealista:'Ideali', fotocasa:'Fotocasa', localret:'Localret', bpime:'Bpime', habitaclia:'Habitaclia', pisoscom:'Pisoscom', masachs:'Masachs', incasol:'Incasol', enalquiler:'Enalquiler', yalocales:'Yalocales', locanex:'Locanex', wallapop:'Wallapop', milanuncios:'Milanuncios', infonegocio:'Infonegocio', ajuntament:'Ajuntament', nolkers:'Nolkers', flamat:'Flamat', agincat:'Agincat', apigs:'Apigs', espaipropi:'Espaipropi', cameva:'Cameva', nostrallar:'Nostrallar', century21:'Century21', jcimmobles:'Jcimmobles' };
+  const portals = allPortalIds.filter(p => { const el = document.getElementById('portal' + portalIdMap[p]); return el && el.checked; });
+
+  const customActius = customPortals.filter(p => {
+    const el = document.getElementById('chk_' + p.id);
+    return el && el.checked;
+  });
+  const allActiveNames = [
+    ...portals.map(p => PORTALS[p]?.name || p),
+    ...customActius.map(p => p.name)
+  ];
+  const zonesTotal = parseInt(document.getElementById('slOfi').value||0) + parseInt(document.getElementById('slLab').value||0) + parseInt(document.getElementById('slMag').value||0) + parseInt(document.getElementById('slRec').value||0);
+  const usDesc = document.getElementById('usLocal').value.trim() || 'ús no especificat';
+  const zonaLabel = params.zonaSabadell ? (ZONES_SABADELL[params.zonaSabadell] || params.zonaSabadell) : '';
+  const locDesc = params.municipi + (zonaLabel ? ' · ' + zonaLabel : '') + (params.zonaEsp ? ' · ' + params.zonaEsp : '');
+  const periodeLabel = SCHEDULE_INFO[document.getElementById('selPeriode').value]?.label || '';
+
+  document.getElementById('aiLog').innerHTML = `
+    <div style="font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text3);font-weight:600;margin-bottom:8px">Configuració de la cerca</div>
+    <div class="log-line"><span class="log-ok">✓</span><span style="color:var(--text2)">Portals: ${allActiveNames.join(', ')}</span></div>
+    <div class="log-line"><span class="log-ok">✓</span><span style="color:var(--text2)">${currentResults.length} locals · ${locDesc} · ${params.minM2}–${params.maxM2} m²${zonesTotal > 0 ? ' · Zones: ' + zonesTotal + ' m²' : ''}</span></div>
+    <div class="log-line"><span class="log-info">↻</span><span style="color:var(--text2)">Programació: ${periodeLabel}</span></div>
+  `;
+
+  renderResults(currentResults);
+}
+
+function resetForm() {
+  setM2Mode('range');
+  setPreuMode('range');
+  document.getElementById('m2RangeMin').value = 70;
+  document.getElementById('m2RangeMax').value = 100;
+  updateDual('m2');
+  document.getElementById('preuRangeMin').value = 600;
+  document.getElementById('preuRangeMax').value = 800;
+  updateDual('preu');
+  document.getElementById('exactM2').value = 85;
+  document.getElementById('exactPreu').value = 1500;
+  document.getElementById('chkLloguer').checked = true;
+  document.getElementById('chkCompra').checked = true;
+  if (document.getElementById('selZonaSabadell')) document.getElementById('selZonaSabadell').value = '';
+  document.getElementById('slOfi').value = 25;
+  document.getElementById('slLab').value = 60;
+  document.getElementById('slMag').value = 30;
+  updateZoneTotal();
+  document.getElementById('selAlcada').value = '4';
+  document.getElementById('accPeuCarrer').checked = true;
+  document.getElementById('accAscensor').checked = true;
+  document.getElementById('accRampa').checked = false;
+  document.getElementById('parkInclos').checked = true;
+  document.getElementById('parkProper').checked = true;
+  document.getElementById('parkCarrer').checked = false;
+  document.getElementById('selDistParking').value = '200';
+  selectedForCompare.clear();
+  var _cb=document.getElementById('compareBar'); if(_cb) _cb.classList.remove('visible');
+}
+
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') { tancarFiltres(); closeModal(); }
+});
+
+// ── DRAWER MÒBIL ──
+function obrirFiltres() {
+  document.getElementById('sidebar').classList.add('open');
+  document.getElementById('drawerBackdrop').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function tancarFiltres() {
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('drawerBackdrop').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+// ── TORNAR A L'INICI ──
+function tornarInici() {
+  document.getElementById('resultsState').style.display = 'none';
+  document.getElementById('loadingState').style.display = 'none';
+  var mw = document.querySelector('.mobile-welcome');
+  if (window.innerWidth <= 767) {
+    if (mw) mw.style.display = 'flex';
+    document.getElementById('welcomeState').style.display = 'none';
+  } else {
+    document.getElementById('welcomeState').style.display = 'flex';
+    if (mw) mw.style.display = 'none';
+  }
+}
+
+// ── CARREGAR DADES REALS ──
+async function carregarResultats() {
+  try {
+    var resp = await fetch('./data/resultats.json?t=' + Date.now());
+    if (!resp.ok) throw new Error('no data');
+    var dades = await resp.json();
+    if (!dades || dades.length === 0) throw new Error('empty');
+    window._dadesProduccio = dades;
+    currentResults = dades;
+    currentResults.sort(function(a,b){return b.score-a.score;});
+    document.getElementById('welcomeState').style.display = 'none';
+    var mw = document.querySelector('.mobile-welcome');
+    if (mw) mw.style.display = 'none';
+    document.getElementById('resultsState').style.display = 'flex';
+    var log = document.getElementById('aiLog');
+    if (log) log.innerHTML = '<div class="log-line"><span class="log-ok">✓</span><span style="color:var(--text2)">' + dades.length + ' locals carregats</span></div>';
+    renderResults(currentResults);
+  } catch(e) {
+    window._dadesProduccio = [];
+  }
+}
+
+function filtrarResultats(dades, params) {
+  return dades.filter(function(r) {
+    var m2ok = r.m2 >= params.minM2 && r.m2 <= params.maxM2;
+    var preuok = r.modalitat === 'compra' || (r.preu >= params.minPreu && r.preu <= params.maxPreu);
+    var modok = (params.lloguer && r.modalitat === 'lloguer') || (params.compra && r.modalitat === 'compra') || r.modalitat === 'ambdos';
+    return m2ok && preuok && modok;
+  });
+}
+
+// ── ADMIN ──
+var GAS_URL = 'https://script.google.com/macros/s/AKfycbx4raLXNBgu8Ua4sVJM0lfg_Fat9jF2Q6bbCSMgKII_7iuvs-X_LCEwUwDJ4POpPc4Cjg/exec';
+var ADMIN_SECRET = "";
+
+function initAdmin() {
+  var params = new URLSearchParams(window.location.search);
+  if (params.get('admin') === '1') {
+    document.getElementById('adminBar').classList.add('visible');
+    var btnExec = document.getElementById('btnExecAdmin');
+    var btnCerca = document.getElementById('btnCerca');
+    if (btnExec) btnExec.style.display = 'inline-block';
+    if (btnCerca) btnCerca.style.display = 'none';
+    var info = document.getElementById('adminLastRun');
+    if (info && window._dadesProduccio && window._dadesProduccio.length > 0) {
+      var ultima = window._dadesProduccio[0].dataCaptura;
+      if (ultima) {
+        var d = new Date(ultima);
+        info.textContent = 'Última execució: ' + d.toLocaleDateString('ca-ES') + ' · ' + d.toLocaleTimeString('ca-ES',{hour:'2-digit',minute:'2-digit'}) + 'h · ' + window._dadesProduccio.length + ' locals';
+      }
+    }
+  }
+}
+
+function executarCercaAdmin() {
+  var url = GAS_URL + '?secret=' + ADMIN_SECRET;
+  var win = window.open(url, '_blank');
+  if (!win) window.location.href = url;
+}
+
+carregarResultats().then(function(){ initAdmin(); });
+
+</script>
+</body>
+</html>
