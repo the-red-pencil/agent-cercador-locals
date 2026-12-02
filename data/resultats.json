@@ -1,0 +1,1952 @@
+[
+  {
+    "id": 21,
+    "address": "District La Concòrdia - Can Rull, Sabadell",
+    "district": "District La Concòrdia - Can Rull, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 900,
+    "m2": 82,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112826526",
+    "urlAnunci": "https://www.idealista.com/inmueble/112826526/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeoencMznejo3cGCD73CPcloyULyPWbqMs?Expires=1792917849&Signature=MEYCIQCOHv3wvPOLTP6xMeJOipmV0SRXzTohdYLrSoYyNKeIkAIhAOHmunaCrUCbpdoWYfI-47e23710arT29fKH6pm9UKXx&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 35,
+    "coords": [
+      41.5548288,
+      2.0860969
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:33.360Z"
+  },
+  {
+    "id": 18,
+    "address": "District Centre, Sabadell",
+    "district": "District Centre, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1000,
+    "m2": 90,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112820450",
+    "urlAnunci": "https://www.idealista.com/inmueble/112820450/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXejzneAtXcIqHcGCD73enqAPj4GyPWbqMs?Expires=1792917847&Signature=MEUCIAg02fktDm9yLfo6vrjEVvU9PDV2udfPcPIXVhiiMB78AiEAy5h2shKPHEdEH7V-PJ64afk7nXOzvBddtwmWKfEoY6k_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 30,
+    "coords": [
+      41.5401254,
+      2.1105525
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:29.584Z"
+  },
+  {
+    "id": 17,
+    "address": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "district": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 600,
+    "m2": 130,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "104847897",
+    "urlAnunci": "https://www.idealista.com/inmueble/104847897/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXclJXc-93ceDHcGCD56gCV6owsIyPWbqMs?Expires=1792917847&Signature=MEUCIQC~Fz-sGFULVYGpO2w0E26jmAvIMa4FrWHf0GoCdY3D0wIgEwv42VsQVWaXyppt47-SZBxZQTU9YkfLaq2vWOyMBOg_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 27,
+    "coords": [
+      41.5603705,
+      2.1040915
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:28.308Z"
+  },
+  {
+    "id": 19,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 650,
+    "m2": 56,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112801047",
+    "urlAnunci": "https://www.idealista.com/inmueble/112801047/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXe1Bnf3gHeoHncGCD56DKP3CAw-yPWbqMs?Expires=1792917848&Signature=MEQCIFFnE-13F7mTpC0jVS0LcaPmD-kb1nsdM39vvMSUd5zlAiB0GY~G5tz6Ze6LavIqxy8vDIITvhP5NdIq3SWR9cQhcA__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 27,
+    "coords": [
+      41.5558846,
+      2.1053084
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:30.842Z"
+  },
+  {
+    "id": 46,
+    "address": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "district": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 85000,
+    "m2": 99,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112815841",
+    "urlAnunci": "https://www.idealista.com/inmueble/112815841/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXce2neAHnej93ebVNF3Bgg-9yUM9_cl98j1m6jL?Expires=1792917860&Signature=MEYCIQC5tuTRREqghCU-8H4sYNifPrStLD4HuR5hhpQgZa6ztQIhAIBJICBvz-gg8elisV3dyw2DzWZLTz1n0oSXGuLBfJi9&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 20,
+    "coords": [
+      41.5634612,
+      2.1050442
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:46:05.127Z"
+  },
+  {
+    "id": 49,
+    "address": "Calle d'Alfons Sala, 5",
+    "district": "Calle d'Alfons Sala, 5",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 150000,
+    "m2": 82,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112817827",
+    "urlAnunci": "https://www.idealista.com/inmueble/112817827/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcIDHcLm3e1qHcGCD73BgYI9wyjyPWbqMs?Expires=1792917860&Signature=MEUCIQC5PzHPRxZGt09PO9yLd~srePWb-bXFMsaODA~EIf3KLQIgGLNBtpyqzPWXIut5a~53bK5xoe1ImJgTTyO-pOVrMuQ_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 20,
+    "coords": [
+      41.5500644,
+      2.1144394
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:46:08.980Z"
+  },
+  {
+    "id": 10,
+    "address": "Calle d'En Font, 33",
+    "district": "Calle d'En Font, 33",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 700,
+    "m2": 21,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "40449355",
+    "urlAnunci": "https://www.idealista.com/inmueble/40449355/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcIgHcLDHc-93d6PiWj9wh6JSXI9Zuoyw?Expires=1792917842&Signature=MEUCIQDOKlRfavItIQC5OR836qN9an4OeyakSxZr3gt3sxcdwwIgZSgwrnfK9JBQja7dewPEOw3ALz1K0kEGteX1aDGDkEA_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 15,
+    "coords": [
+      41.5465166,
+      2.1057699
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:19.401Z"
+  },
+  {
+    "id": 12,
+    "address": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "district": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 500,
+    "m2": 180,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "103728503",
+    "urlAnunci": "https://www.idealista.com/inmueble/103728503/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcLDHcIo3ebJXcGBoA-9_cGCKOjyPWbqMs?Expires=1792917843&Signature=MEUCIAUvN8olHRnFbtGKgzdFZfgqX81BNIZEY-7Ib0EcdhRbAiEAqp48MaPsg95ZkUh-IVm9ltKfATrpS2yAn3OSue6OBJc_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 15,
+    "coords": [
+      41.5695627,
+      2.0882463
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:21.950Z"
+  },
+  {
+    "id": 20,
+    "address": "District La Concòrdia - Can Rull, Sabadell",
+    "district": "District La Concòrdia - Can Rull, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 830,
+    "m2": 30,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112822944",
+    "urlAnunci": "https://www.idealista.com/inmueble/112822944/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXebCHfODHc-tXcGCD739wYMgIAlyPWbqMs?Expires=1792917847&Signature=MEQCIBHEbho9u5bkCo~YYFk~94eTLdVABK4ivOQ0zOoJEraxAiATN0bUz0cYC3QNxsZMSzS7ZSrr8Dvgny96IfSoLn-w9w__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 15,
+    "coords": [
+      41.5575575,
+      2.0847453
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:32.109Z"
+  },
+  {
+    "id": 23,
+    "address": "Calle del Mont Blanc, 59",
+    "district": "Calle del Mont Blanc, 59",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 918,
+    "m2": 202,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112790361",
+    "urlAnunci": "https://www.idealista.com/inmueble/112790361/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXf3gHcLm3c-zncGCD56eiWjDHoGyPWbqMs?Expires=1792917850&Signature=MEUCIQCg18BvxSpS4~QhgVAw6Ece09Uggn6k64kU2i3P4A2ZHwIgfRN7NZH556wnditOj~3TLUe3vGumalCoVs38iotbvao_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 15,
+    "coords": [
+      41.5695464,
+      2.086899
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:35.886Z"
+  },
+  {
+    "id": 36,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 85000,
+    "m2": 111,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112875957",
+    "urlAnunci": "https://www.idealista.com/inmueble/112875957/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeoznfao3cLPncGCD4MBqMMowYLyPWbqMs?Expires=1792917855&Signature=MEUCIB3f9iZw9qCyETCj-ywWIROnSdxlhXmk0xnOOgXv25emAiEAppElYLL-DjpEOMxHxDVMaUSDG1AMKXVBHWYXh5tSkIc_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 12,
+    "coords": [
+      41.5450261,
+      2.0879198
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:52.406Z"
+  },
+  {
+    "id": 37,
+    "address": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "district": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 47000,
+    "m2": 65,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112838162",
+    "urlAnunci": "https://www.idealista.com/inmueble/112838162/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXclCHeb2ncePncGCD73PgwGPiUMyPWbqMs?Expires=1792917855&Signature=MEQCIFga3E4xj74sWSVuDoQhI0tjanUWd6B52FZoii-IZNmvAiBJjImjSHEQxUlufmUx6XqfbBlTuKjoMp1DbGNV4Smc9Q__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 12,
+    "coords": [
+      41.52831,
+      2.1109508
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:53.677Z"
+  },
+  {
+    "id": 41,
+    "address": "District Centre, Sabadell",
+    "district": "District Centre, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 60000,
+    "m2": 120,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112813295",
+    "urlAnunci": "https://www.idealista.com/inmueble/112813295/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXf3Pnf3Pne1o3cGCD56gKOjCyV6yPWbqMs?Expires=1792917857&Signature=MEYCIQC1BLC5zoOVgeyA2MuPhZ1EjsNDFV~97aDuFVbdLP~wrwIhALOLH-ux413m1v-kdjGbekVu94dEw~qg6M2m3qB~SK59&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 12,
+    "coords": [
+      41.5454049,
+      2.0969748
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:58.746Z"
+  },
+  {
+    "id": 45,
+    "address": "District La Concòrdia - Can Rull, Sabadell",
+    "district": "District La Concòrdia - Can Rull, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 158000,
+    "m2": 58,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112781625",
+    "urlAnunci": "https://www.idealista.com/inmueble/112781625/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXejC3e1tXe1tXcGCD4GgHol9wwlyPWbqMs?Expires=1792917859&Signature=MEUCIH7Q~AQ7VUt9Qma-mTuzPtq7pqUuyY5jQjvv3kU3OeYiAiEAsSizU~XZBfr-D4ViHEso17Mp7oexu6YnCkAUMzBAuSA_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 12,
+    "coords": [
+      41.5562007,
+      2.0960696
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:46:03.856Z"
+  },
+  {
+    "id": 50,
+    "address": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "district": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 85000,
+    "m2": 59,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112776482",
+    "urlAnunci": "https://www.idealista.com/inmueble/112776482/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXf3encIDHcMJXcGCD4GC_ejPgYLyPWbqMs?Expires=1792917861&Signature=MEUCIDfwMK9YzqsvMXDvjcxHyYV-ZsFS9i~xEeNLX2xsuvW9AiEA1ywPqeitlpFfQZlBfonvPL8lUg2MxVSw4F5EFTxA2L4_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 12,
+    "coords": [
+      41.5689824,
+      2.081792
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:46:10.248Z"
+  },
+  {
+    "id": 3,
+    "address": "District Centre, Sabadell",
+    "district": "District Centre, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1200,
+    "m2": 152,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112894743",
+    "urlAnunci": "https://www.idealista.com/inmueble/112894743/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcMHneoBncMm3cGCD4MPiWjDAYLyPWbqMs?Expires=1792917838&Signature=MEQCIENbULHq655--1zUiC5XUpvDKwj~S1M7TNWmtt~12FmeAiByiiB3xW04K0KMJmU3dHBytDLzBqcL7K2NbgDQbI4-3w__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 10,
+    "coords": [
+      41.5472938,
+      2.1149015
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:10.364Z"
+  },
+  {
+    "id": 11,
+    "address": "District Centre, Sabadell",
+    "district": "District Centre, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1000,
+    "m2": 148,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112895738",
+    "urlAnunci": "https://www.idealista.com/inmueble/112895738/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXe1o3ce93f3zncGCD4MPgh6o_d6yPWbqMs?Expires=1792917843&Signature=MEUCIFS6Z8kKMZUiKWNhaWFdcI72CJw1iMCP6LLpLTAO2BgkAiEAiVRI9edOciVe2AcZ29KXXJux6khVMcqKeVC6wa-2o2I_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 10,
+    "coords": [
+      41.5481632,
+      2.0983806
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:20.675Z"
+  },
+  {
+    "id": 26,
+    "address": "District La Concòrdia - Can Rull, Sabadell",
+    "district": "District La Concòrdia - Can Rull, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1050,
+    "m2": 1128,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112702222",
+    "urlAnunci": "https://www.idealista.com/inmueble/112702222/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXfOPneACHcG93cGCAuABgs-BnoGyPWbqMs?Expires=1792917850&Signature=MEQCIDPC2pWrUslORlHaoglD4Ta8IZB0r25SLcP-RIyPFcJuAiAGf0~usfw0CAlzCKt21iMD5YuQFsRXT51HqwjO2J1xsg__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 10,
+    "coords": [
+      41.5580448,
+      2.0839639
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:39.747Z"
+  },
+  {
+    "id": 27,
+    "address": "Calle de Cabanyes, 48",
+    "district": "Calle de Cabanyes, 48",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1175,
+    "m2": 186,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112806843",
+    "urlAnunci": "https://www.idealista.com/inmueble/112806843/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcMPneo2ncLo3cGCD56CwgGgAsMyPWbqMs?Expires=1792917850&Signature=MEQCIDSSqFnwGypbyAg9I5w6VHKorwaK0JMPwzLZH2SRBkfWAiAI7psG6X24n2vTqIl-RsXkInwZ3V7uGVqWiyk8LusVbw__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 10,
+    "coords": [
+      41.5335933,
+      2.106186
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:41.017Z"
+  },
+  {
+    "id": 29,
+    "address": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "district": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1200,
+    "m2": 300,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "91847004",
+    "urlAnunci": "https://www.idealista.com/inmueble/91847004/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXf3tXeom3ejo3c-egijPgw-owjI9Zuoyw?Expires=1792917851&Signature=MEYCIQDgXrUXtE5-9pu7FLd34UVHCC7olk-kxiMYDUFEImLK~gIhALm~5Ik81WJXN85uoywB7-s53TdOX2QVSW7DHEX4F6nM&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 10,
+    "coords": [
+      41.535842,
+      2.1165999
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:43.537Z"
+  },
+  {
+    "id": 1,
+    "address": "District Centre, Sabadell",
+    "district": "District Centre, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1700,
+    "m2": 160,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "111915810",
+    "urlAnunci": "https://www.idealista.com/inmueble/111915810/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcLJXf3HnejCHcGCAwMBj6jo4AGyPWbqMs?Expires=1792917838&Signature=MEYCIQD4IlLrhkVWjBQqmsONMMuvELGZHC34wYXz0I8ymRIfaAIhAMe8-W6aTxul4yrUmTCGY7VmwvmWA5ABv8zRSLB5BaYm&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5475017,
+      2.1054275
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:07.359Z"
+  },
+  {
+    "id": 2,
+    "address": "Camino Can Quadres, 41",
+    "district": "Camino Can Quadres, 41",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1600,
+    "m2": 410,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112871866",
+    "urlAnunci": "https://www.idealista.com/inmueble/112871866/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcIJXeo93ce2ncGCD4MJXoIgD4LyPWbqMs?Expires=1792917838&Signature=MEUCIQD4dRcU4qzlkTYKsz~lVnVZBO~0VVVlrvqwsCyuRp0RgwIgRv-4vezPgRlr2rK8RBtPmQPLK~kiVFUZY~PcEruPlh4_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5406657,
+      2.1244296
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:08.637Z"
+  },
+  {
+    "id": 4,
+    "address": "Calle de l'Escola Industrial, 10",
+    "district": "Calle de l'Escola Industrial, 10",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 3300,
+    "m2": 200,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112870313",
+    "urlAnunci": "https://www.idealista.com/inmueble/112870313/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXfaDHeAC3f3PncGCD4IgAujgAyjyPWbqMs?Expires=1792917838&Signature=MEYCIQCOlCpp9kgDzhIkAeiGhns~562XD92CfYHqJYfIozNFfgIhAKYmXIoetls6vMDxqWF22IGc4RwthCGOMejmVlJmv6P0&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5477427,
+      2.1064983
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:11.635Z"
+  },
+  {
+    "id": 5,
+    "address": "Avenida d'Estrasburg, 167",
+    "district": "Avenida d'Estrasburg, 167",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1550,
+    "m2": 145,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "108115358",
+    "urlAnunci": "https://www.idealista.com/inmueble/108115358/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeAJXf3CHcLCHcGCD4MJT4IJQg-yPWbqMs?Expires=1792917839&Signature=MEYCIQDOeA9uLKkO6l3Mgj-6jqTjW6Lfj5rQbUq9c~oAxLtbmAIhAP4~05Mh3tBLo5mqfFWmRImjWLtA9l~RIF3slmj99ct0&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5604404,
+      2.0789401
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:13.022Z"
+  },
+  {
+    "id": 6,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 12000,
+    "m2": 303,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112862760",
+    "urlAnunci": "https://www.idealista.com/inmueble/112862760/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXfOC3ejqHcMzncGCD4ICwYGDAwGyPWbqMs?Expires=1792917840&Signature=MEYCIQDNlFv9N7~LHeqPI0rwkkN9v6jG3kpBomkrEJmvUvCtxgIhAOjo4Z9bH9OATLxSJjxlVwWgoQiasgmCtBNDvJes4SOp&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.511994,
+      2.1059632
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:14.298Z"
+  },
+  {
+    "id": 7,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 21054,
+    "m2": 3054,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112832503",
+    "urlAnunci": "https://www.idealista.com/inmueble/112832503/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXc-93d6DHcItXcGCD73o6N693oIyPWbqMs?Expires=1792917840&Signature=MEUCIQCM4G452nA23nVAQ9ixhVn7Qzojq6bDtDdMszGSCC~u-AIgXBssfJt92IqtipVSltRXD1q8gmMH685sElUoUKofbVQ_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.541495,
+      2.1332864
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:15.578Z"
+  },
+  {
+    "id": 8,
+    "address": "Rambla, 8 -26",
+    "district": "Rambla, 8 -26",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1950,
+    "m2": 22,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112860742",
+    "urlAnunci": "https://www.idealista.com/inmueble/112860742/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXceo3cIPnclCHcGCD4IowwI9wY-yPWbqMs?Expires=1792917841&Signature=MEQCIFad~onNgZEbkKl5-Yhag-~Aa7g8aZjPF6Zm8ushL9GwAiBWkMX8MtpBuf-YIMWjdleKZ3LCoytke2NHIIwzXuExVQ__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5458546,
+      2.109324
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:16.861Z"
+  },
+  {
+    "id": 9,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 14250,
+    "m2": 955,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112862709",
+    "urlAnunci": "https://www.idealista.com/inmueble/112862709/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXd6gHejqHcGgHcGCD4ICyWADAZ6yPWbqMs?Expires=1792917842&Signature=MEQCIH1wWtUkqN7t7Uet4VHsCA1HTn7lh7VXUzPC2X9GIKOLAiACOMnZV5BrTWsMbAMf7eclwBEpQV2TXrnc5qXJRlhnBQ__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5132207,
+      2.1073656
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:18.124Z"
+  },
+  {
+    "id": 13,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 18800,
+    "m2": 1256,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112862780",
+    "urlAnunci": "https://www.idealista.com/inmueble/112862780/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXclgHf3Bnc-93cGCD4ICwZ6DAj3yPWbqMs?Expires=1792917843&Signature=MEUCIQC-X851bCGrDJI-nFfE3pD6QMuk63F1XHNn9jPegB7AlQIgROOiB6FTH-4GsaJIXGoUFinD5DkzerAtP36W54CbZFY_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5121402,
+      2.10699
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:23.225Z"
+  },
+  {
+    "id": 14,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1950,
+    "m2": 350,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112837958",
+    "urlAnunci": "https://www.idealista.com/inmueble/112837958/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXejBncMqHf3qHcGCD73PggI9wglyPWbqMs?Expires=1792917843&Signature=MEQCIH2jLAS~cgLAYHftDuAmzPAhL3OvfpgQxxHjRs2wDz2zAiAPYu3gCrOLCaPa2H5sfed9PCnPF4qARUFR35G1hL5pzg__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5417899,
+      2.1054098
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:24.505Z"
+  },
+  {
+    "id": 15,
+    "address": "Carretera de Caldes Nn",
+    "district": "Carretera de Caldes Nn",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 5500,
+    "m2": 1250,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "106035579",
+    "urlAnunci": "https://www.idealista.com/inmueble/106035579/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeb93f393fOtXcGegsLgHoLeiX3yPWbqMs?Expires=1792917844&Signature=MEUCIEJjIBxggILEVgOl2wdOao37nQOLy-XfiTTHzbzhxx4YAiEAvaKGqXStPqO-M-maDGIFS-ppG5lVzc15jwdG63G461c_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5588232,
+      2.1177962
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:25.763Z"
+  },
+  {
+    "id": 16,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 2500,
+    "m2": 470,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112824569",
+    "urlAnunci": "https://www.idealista.com/inmueble/112824569/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeAznd6JXceqHcGCD7396MLJQt6yPWbqMs?Expires=1792917846&Signature=MEUCIFMHrYij2MjCkzYJnQOkUpBeBKKbfZiBMoxvHPtkG9kwAiEAgT0fWyZrJJrftadmj1QxJVUYjp4b0QhKaZKwFSGezxs_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5342075,
+      2.1071245
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:27.038Z"
+  },
+  {
+    "id": 22,
+    "address": "Rambla, 22",
+    "district": "Rambla, 22",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1950,
+    "m2": 20,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112797954",
+    "urlAnunci": "https://www.idealista.com/inmueble/112797954/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXejznclqHejencGCD56owsL93oMyPWbqMs?Expires=1792917850&Signature=MEYCIQCoXMFTIHYL~2WjyR3cib5CEMwzbtS8GmQU2ZswJcqnVgIhAOYd2tqj4AQW1k-e2ua1vInlh4WGYvEyt5AtqV8u7tqa&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5456312,
+      2.1093537
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:34.625Z"
+  },
+  {
+    "id": 24,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 2500,
+    "m2": 514,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112825970",
+    "urlAnunci": "https://www.idealista.com/inmueble/112825970/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcI2nceJXfOo3cGCD73CAb39wsIyPWbqMs?Expires=1792917850&Signature=MEQCIEQ0MyBH~Ai6iiEy3n7D2OtWB4xp7sSUmgTnQLDe-FfEAiBG03ayeWrdXtwxTlY-Xh5nlR4YUJu7jek86bU72XIhKg__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5330378,
+      2.1079818
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:37.213Z"
+  },
+  {
+    "id": 25,
+    "address": "Rambla Nn",
+    "district": "Rambla Nn",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 4500,
+    "m2": 260,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112793929",
+    "urlAnunci": "https://www.idealista.com/inmueble/112793929/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXebqHcMJXclHncGCAiAPveAJaOAyPWbqMs?Expires=1792917850&Signature=MEQCIBhtumR8cGNHC-zFmTw72XXDK9u3iaXbut-bvylReLnVAiBUzJ6LpTzexmNGduYcQXI1V08ZWUJty~rf0SOqnlJXyw__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5426228,
+      2.1109518
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:38.484Z"
+  },
+  {
+    "id": 28,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 8645,
+    "m2": 1330,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112834053",
+    "urlAnunci": "https://www.idealista.com/inmueble/112834053/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeAznejDHcIgHcGCD73Cwaj9wwlyPWbqMs?Expires=1792917842&Signature=MEUCIBt3llMru2oZzH1WDMRp9Dma1aB~thfWdcnkiCBEcZq1AiEAqkCVEtieZXuKKia~LnjMD-WJxpVha3jC-yRBG41KoHA_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5423568,
+      2.1366546
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:42.274Z"
+  },
+  {
+    "id": 30,
+    "address": "District Centre, Sabadell",
+    "district": "District Centre, Sabadell",
+    "type": "local",
+    "modalitat": "lloguer",
+    "preu": 1500,
+    "m2": 160,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112832656",
+    "urlAnunci": "https://www.idealista.com/inmueble/112832656/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXf3gHc-qHceencGCD73o4A-CAwLyPWbqMs?Expires=1792917852&Signature=MEUCIDg4gjaiSUKoj89En5MAwmmNpndF9Z1qGjfQ4Is60EGRAiEAh-Ps5YUBZas2YxcuJ1-hN-J3230wGuHzP1E-eQhd-cM_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5493821,
+      2.1133354
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:44.809Z"
+  },
+  {
+    "id": 31,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 870000,
+    "m2": 1080,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112852953",
+    "urlAnunci": "https://www.idealista.com/inmueble/112852953/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXeo93d6C3ej2ncGCD4I9z6jevcLyPWbqMs?Expires=1792917853&Signature=MEUCIQC5oiujoW7QeiEhIo8t1xznt6zAx8GSYQPmBBlWBwZEZQIgdngvTdjHP6195tBHs6Ht4rMSm544saiJCzbviRDOGtc_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5341951,
+      2.1077843
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:46.079Z"
+  },
+  {
+    "id": 32,
+    "address": "District Centre, Sabadell",
+    "district": "District Centre, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 147000,
+    "m2": 152,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112894750",
+    "urlAnunci": "https://www.idealista.com/inmueble/112894750/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXclHncGJXfam3cGCD4MPiWj94AlyPWbqMs?Expires=1792917852&Signature=MEQCIFaKYso3BnuqgbzsxMzz9ujrf7hDpJXRUbF0WDxQL~G2AiAI5J~BvxaCZddBNUpmm4NQhcx-k0GRrCRUBf70KYYYNg__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5487658,
+      2.1131788
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:47.352Z"
+  },
+  {
+    "id": 33,
+    "address": "District Centre, Sabadell",
+    "district": "District Centre, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 230000,
+    "m2": 287,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112889136",
+    "urlAnunci": "https://www.idealista.com/inmueble/112889136/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcGo3ejzncIC3cGCD4MoyWj9wYIyPWbqMs?Expires=1792917852&Signature=MEUCID0WK0dP3rzzkaflbWVH9sWygYvm6Eo~1Y3oN~4O7OIjAiEAvGn8UZ3FXBgtgmH0iVVSKIrEVo8VZMLwqViH6Q8fWrU_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5381793,
+      2.109276
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:48.617Z"
+  },
+  {
+    "id": 34,
+    "address": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "district": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 550000,
+    "m2": 430,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112879573",
+    "urlAnunci": "https://www.idealista.com/inmueble/112879573/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXclJXceC3fOPncGCD4Mej6jgCV6yPWbqMs?Expires=1792917853&Signature=MEMCIA2ABdMfhJpLNyJ5ic9Hbuk5U0lH1~OuvIPb2uHgDdlGAh8wGi7Guci5jrkcOWfXQxtDZCFsUvuMBi7EGIAO5PoG&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5275294,
+      2.1207723
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:49.867Z"
+  },
+  {
+    "id": 35,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 875000,
+    "m2": 1101,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112852556",
+    "urlAnunci": "https://www.idealista.com/inmueble/112852556/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXd6m3cGzncLencGCD4I9wt6PgwIyPWbqMs?Expires=1792917854&Signature=MEQCIEQ3r7p7inSLSS3ZBY9WJkCuLYEKoriBCqZXr54OiSfQAiBFEOx5L5IUXSJgKV4QAA-w2lXDr3xh0pGIYTNKrDZGzg__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5377935,
+      2.1088369
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:51.135Z"
+  },
+  {
+    "id": 38,
+    "address": "Calle de Lluís Creus Nn",
+    "district": "Calle de Lluís Creus Nn",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 48000,
+    "m2": 33,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112829230",
+    "urlAnunci": "https://www.idealista.com/inmueble/112829230/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcl93ejgHd6qHcGCD73DPcLoyUGyPWbqMs?Expires=1792917856&Signature=MEUCIHpWLe3WSvvTHp-7n0T6v6CCkJZYY~h9WPwVp3bZLVYxAiEAipfk~MyKlI84xcyXCn1FA332aKuZh3HQvs30DgC628k_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5284109,
+      2.1079563
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:54.947Z"
+  },
+  {
+    "id": 39,
+    "address": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "district": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 235000,
+    "m2": 237,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112826696",
+    "urlAnunci": "https://www.idealista.com/inmueble/112826696/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcMzneom3fODHcGCD73CPejJT4lyPWbqMs?Expires=1792917856&Signature=MEUCIQDS6fmVquexfAzwZnk1CQY3dSLEu3GsvqkGm161wxlqXgIgC~2BcQIxQlS9cTAePo4WSZqTMm97EF4NjkNF8ANigdM_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5358056,
+      2.1197649
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:56.211Z"
+  },
+  {
+    "id": 40,
+    "address": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "district": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 190000,
+    "m2": 200,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112837562",
+    "urlAnunci": "https://www.idealista.com/inmueble/112837562/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXd6eneACHceJXcGCD73PvcGBgYLyPWbqMs?Expires=1792917855&Signature=MEUCIQCu91dh-Rg7wxD4xPxHIE2nwoLJbRvdf61fMWdBaaM4fwIgRwVt06PCh--6rYz~tsUaPYhGLalOBWvxiMr5vOfYkr8_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5362836,
+      2.1182392
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:45:57.480Z"
+  },
+  {
+    "id": 42,
+    "address": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "district": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 169000,
+    "m2": 307,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112826191",
+    "urlAnunci": "https://www.idealista.com/inmueble/112826191/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXe12nf3znd6JXcGCD73CHoGCAb3yPWbqMs?Expires=1792917857&Signature=MEUCICx~w6r7Idug-yrmLcXpv6D5VTz3G6cCi6TyWE33DTwNAiEA4JuylErHem6HNozm1a0QPnS3rxPsrzFSxByUIGvCyS8_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5289956,
+      2.1188079
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:46:00.027Z"
+  },
+  {
+    "id": 43,
+    "address": "Sabadell, Vallès Occidental, Barcelona",
+    "district": "Sabadell, Vallès Occidental, Barcelona",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 235000,
+    "m2": 174,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112839188",
+    "urlAnunci": "https://www.idealista.com/inmueble/112839188/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXf3HncMJXfaJXcGCD73gCULCIAlyPWbqMs?Expires=1792917857&Signature=MEUCIQDwHwoOcsc3rYTtbiq03lCNg3TK0ZeWXwYyENXJ8vkM7wIgZAhG85-DVltlHQFRMwg6bEfXmW42wxzLIeMBuTJt8Fw_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5373088,
+      2.1046656
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:46:01.299Z"
+  },
+  {
+    "id": 44,
+    "address": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "district": "District Ca N'Oriac - Can Puiggener, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 230000,
+    "m2": 512,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112890584",
+    "urlAnunci": "https://www.idealista.com/inmueble/112890584/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXcGenc-PncMencGCD4Mo6OjPgsMyPWbqMs?Expires=1792917858&Signature=MEUCICqw7FTmOrKaHo4ZVsKcVnhR8DX3Ert95dR9tfj-BELEAiEA-X6VPyLQ5rJZVxVSGjIyb2tEeDMpMkobJVavzh6QgT0_&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5694314,
+      2.0993399
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:46:02.568Z"
+  },
+  {
+    "id": 47,
+    "address": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "district": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 240000,
+    "m2": 424,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "112825678",
+    "urlAnunci": "https://www.idealista.com/inmueble/112825678/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXd6C3clDHcLJXcGCD73CCX3JQv3yPWbqMs?Expires=1792917859&Signature=MEQCIGIXjLY6jAkRXdSChDHC24y1gmYTCco3rs8xMUJ7fQr6AiBIU-6u7raZCjyilA3d2HDX0gpX8f3QlEBvp57j~aGvbg__&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.5325417,
+      2.1202784
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:46:06.393Z"
+  },
+  {
+    "id": 48,
+    "address": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "district": "District La Creu de Barberà - Avinguda - Eixample, Sabadell",
+    "type": "local",
+    "modalitat": "compra",
+    "preu": 225000,
+    "m2": 300,
+    "alcada": 3,
+    "planta": "altre",
+    "parkingProper": {
+      "tipus": "carrer",
+      "distancia": 200
+    },
+    "requisits": {
+      "trifasica": false,
+      "fibra": false,
+      "carrega": false,
+      "aire": false,
+      "acces": false,
+      "parking": false,
+      "bany": false,
+      "cuina": false
+    },
+    "tags": [],
+    "notesIA": "",
+    "comentaris": "",
+    "portal": "idealista",
+    "ref": "91846980",
+    "urlAnunci": "https://www.idealista.com/inmueble/91846980/",
+    "foto": "https://img4.idealista.com/s/v1/yLv6QcHaG8GQdXf-iXclZqDGd1k6LVp3MsjLdXX8iZCym0gHqPJayDLizmibyOLOZuSbwXf3tXeom3ejo3c-egijPgw-owjI9Zuoyw?Expires=1792917860&Signature=MEYCIQCF58KsAoAZsbum1CIeBvlKEZWsodte6qycFoutX-jvbAIhAObnpYQlp0mtO426w8P3fJzt2hR8P-1r4CpNZntaNBI4&Key-Pair-Id=K20EOYVFELHOX5",
+    "score": 0,
+    "coords": [
+      41.537155,
+      2.1168346
+    ],
+    "contacte": null,
+    "dataCaptura": "2026-10-24T08:46:07.668Z"
+  }
+]
